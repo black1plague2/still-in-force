@@ -1,0 +1,1 @@
+{"image": "vllm/vllm-openai:v0.30.0", "command": ["bash", "-c", "\nexec vllm serve /model   --served-model-name patram   --port 8000   --dtype bfloat16   --max-model-len 32768   --gpu-memory-utilization 0.90   --limit-mm-per-prompt '{\"image\": 5, \"video\": 0}'   --chat-template /patram_patch/chat_template_trained.jinja   --trust-remote-code"], "seconds_to_ready": 129}

@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Still in Force</title>
+<meta name="viewport" content="width=1920, height=1080">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  @font-face { font-family: Bahnschrift; src: url("assets/fonts/bahnschrift.ttf"); font-weight: 300 700; font-stretch: 75% 100%; }
+  @font-face { font-family: "Courier New"; src: url("assets/fonts/courbd.ttf"); font-weight: 700; }
+  :root { --board: #c3ab7f; --deep: #a48a59; --bink: #2a2313; --sheet: #dce8d1; --rule: #b4c9a9; --ink: #171b2e; --soft: #3b4640; --paper: #fbfaf5; --slip: #f3eedd; --blue: #1d3a96; --red: #a51d16; --marker: #ffe45e;
+    --type: "Courier New", monospace; --stamp: Bahnschrift, sans-serif; --quiet: "Segoe UI", sans-serif; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--board); }
+  #root { position: relative; width: 1920px; height: 1080px; overflow: hidden; color: var(--ink); font-family: var(--quiet); }
+  .scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; background: var(--board); background-image: radial-gradient(ellipse at 50% 40%, rgba(255,240,205,.34), rgba(110,82,36,.24) 100%); }
+  .cam { position: absolute; inset: 0; transform-origin: 50% 46%; }
+  .sheet { position: absolute; background: var(--sheet); border-bottom: 3px solid var(--deep); box-shadow: 0 10px 0 rgba(90,68,30,.22); }
+  .sheet::before { content: ""; position: absolute; top: 0; bottom: 0; left: 92px; width: 8px; border: solid #c98f86; border-width: 0 2px; }
+  .label { position: absolute; left: 16px; width: 70px; font: 700 19px/1.2 var(--type); color: var(--red); text-align: right; }
+  .kick { font: 700 26px/1.2 var(--stamp); font-stretch: 75%; letter-spacing: .16em; text-transform: uppercase; color: var(--soft); }
+  .t { font-family: var(--type); font-weight: 700; letter-spacing: -.02em; }
+  .ch { display: inline; opacity: 0; }
+  .stamp { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 40px 14px; border: 7px solid currentColor; outline: 3px solid currentColor; outline-offset: 7px; font: 700 92px/1 var(--stamp); font-stretch: 75%; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); white-space: nowrap; }
+  .stamp small { font-size: .38em; letter-spacing: .14em; }
+  .stamp.red { color: var(--red); border-style: dashed; outline: 0; }
+  .scan { position: absolute; background: var(--paper); box-shadow: 0 18px 40px rgba(60,42,12,.45); }
+  .scan img { display: block; width: 100%; }
+  .slip { position: absolute; background: var(--slip); border: 3px solid var(--bink); padding: 18px 28px; }
+
+  /* 1 the clerk */
+  #hq { left: 90px; top: 130px; width: 860px; height: 420px; }
+  #hq .big { position: absolute; left: 130px; right: 40px; top: 60px; font-size: 58px; line-height: 1.22; }
+  #hq .day { position: absolute; left: 130px; bottom: 48px; font-size: 40px; color: var(--red); border-bottom: 3px solid var(--ink); padding: 0 40px 6px 0; }
+  #hscan { left: 1050px; top: 40px; width: 770px; height: 1240px; overflow: hidden; }
+  #sel { position: absolute; left: 60px; top: 150px; width: 650px; height: 660px; border: 4px dashed var(--blue); background: rgba(29,58,150,.1); transform-origin: 0 0; }
+  #hzero { left: 90px; top: 620px; width: 860px; border-color: var(--red); }
+  #hzero .n { font: 700 128px/1 var(--type); color: var(--red); letter-spacing: -.05em; }
+  #hzero .w { font: 700 40px/1.2 var(--type); }
+  #hzero { display: flex; align-items: center; gap: 34px; }
+
+  /* 2 the name */
+  #tw { position: absolute; inset: 0 0 90px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 70px; }
+  #tstamp { font-size: 190px; border-width: 12px; outline-width: 5px; outline-offset: 12px; padding: 34px 76px 22px; background: rgba(251,250,245,.55); }
+  #tline { font-size: 50px; }
+
+  /* 3 not rare */
+  #grid { position: absolute; left: 107px; top: 212px; width: 1706px; display: grid; grid-template-columns: repeat(49, 26px); column-gap: 9px; row-gap: 8px; }
+  #grid i { width: 26px; height: 36px; background: var(--paper); border: 2px solid var(--bink); }
+  #rhead { position: absolute; left: 107px; right: 107px; top: 70px; display: flex; align-items: flex-end; gap: 30px; }
+  #rhead .n { font-size: 128px; line-height: .8; min-width: 250px; }
+  #rhead .w { font-size: 38px; line-height: 1.18; }
+  #rsix { position: absolute; left: 50%; top: 380px; font-size: 74px; padding: 30px 60px; white-space: nowrap; }
+
+  /* 4 Patram reads */
+  #pscan { left: 90px; top: 50px; width: 800px; height: 900px; overflow: hidden; }
+  #beam { position: absolute; left: 0; right: 0; top: 0; height: 92px; background: linear-gradient(rgba(29,58,150,0), rgba(29,58,150,.26)); border-bottom: 4px solid var(--blue); }
+  #pwords { left: 960px; top: 50px; width: 870px; height: 520px; overflow: hidden; }
+  #pwords .ln { position: relative; margin-left: 124px; margin-right: 26px; font: 700 24.5px/1.4 var(--type); letter-spacing: -.03em; clip-path: inset(0 100% 0 0); min-height: 34px; }
+  #pwords .in { position: absolute; inset: 24px 0 0; -webkit-mask-image: linear-gradient(#000 84%, transparent 97%); mask-image: linear-gradient(#000 84%, transparent 97%); }
+  .fact { position: absolute; left: 960px; width: 870px; height: 108px; display: flex; align-items: center; gap: 26px; background: var(--slip); border: 3px solid var(--bink); padding: 0 28px; }
+  .fact b { font: 700 24px/1.1 var(--stamp); font-stretch: 75%; letter-spacing: .13em; text-transform: uppercase; color: var(--soft); width: 170px; flex: none; }
+  .fact span { font: 700 33px/1.16 var(--type); letter-spacing: -.03em; }
+  .fact.old { border-color: var(--blue); } .fact.old span { color: var(--blue); background: linear-gradient(var(--marker), var(--marker)) no-repeat; padding: 4px 8px; }
+
+  /* 5 the test */
+  .race { left: 100px; top: 60px; width: 1720px; height: 870px; }
+  .race h2 { position: absolute; left: 140px; top: 44px; font: 700 54px/1.15 var(--type); letter-spacing: -.03em; }
+  .race .sub { position: absolute; left: 140px; top: 112px; font: 600 30px/1.3 var(--quiet); color: var(--soft); }
+  .lane { position: absolute; left: 140px; right: 60px; height: 190px; }
+  .lane .who { font: 700 36px/1.1 var(--type); }
+  .lane .who small { font: 600 24px/1 var(--quiet); color: var(--soft); margin-left: 16px; }
+  .lane .boxes { position: absolute; left: 0; top: 56px; display: flex; gap: 6px; }
+  .lane .boxes i { width: 27px; height: 62px; border: 3px solid var(--ink); background: transparent; position: relative; overflow: hidden; }
+  .lane .boxes i.on::before { content: ""; position: absolute; inset: 0; background: var(--c); transform: scaleY(var(--f, 0)); transform-origin: bottom; }
+  .lane .num { position: absolute; right: 0; top: 26px; font: 700 110px/1 var(--type); letter-spacing: -.06em; color: var(--c); }
+  .lane .num small { font-size: 40px; color: var(--soft); letter-spacing: -.02em; }
+  .lane .bar { position: absolute; left: 0; top: 62px; width: 1200px; height: 56px; border: 3px solid var(--ink); }
+  .lane .bar i { display: block; height: 100%; background: var(--c); transform-origin: left; }
+
+  /* 6 and 7 the app */
+  .frame { position: absolute; left: 160px; top: 34px; width: 1600px; height: 900px; background: var(--bink); padding: 6px; box-shadow: 0 26px 60px rgba(50,34,8,.5); overflow: hidden; }
+  .lens { position: absolute; left: 6px; top: 6px; width: 1588px; height: 888px; overflow: hidden; }
+  .film { position: absolute; left: 0; top: 0; width: 1440px; height: 810px; transform-origin: 0 0; }
+  .film video { position: absolute; left: 0; top: 0; width: 1440px; height: 810px; }
+  .hl { position: absolute; background: var(--marker); mix-blend-mode: multiply; transform-origin: left; }
+  .note { position: absolute; background: var(--slip); border: 4px solid var(--bink); padding: 20px 30px; font: 700 38px/1.2 var(--type); letter-spacing: -.03em; box-shadow: 0 12px 24px rgba(50,34,8,.4); }
+  .note.red { border-color: var(--red); color: var(--red); } .note.blue { border-color: var(--blue); color: var(--blue); }
+
+  /* 8 one taken away */
+  #cards { position: absolute; left: 110px; top: 190px; width: 1700px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 34px 30px; }
+  .card { position: relative; height: 250px; background: var(--paper); border: 3px solid var(--bink); }
+  .card .no { position: absolute; left: 18px; top: 14px; font: 700 30px/1 var(--type); }
+  .card .rows { position: absolute; left: 18px; right: 18px; top: 62px; display: grid; gap: 12px; }
+  .card .rows i { height: 7px; background: #cfcab9; } .card .rows i:nth-child(3n) { width: 62%; }
+  .card .gone { position: absolute; left: -3px; right: -3px; top: 104px; height: 70px; border: 3px dashed var(--red); background: var(--board); }
+  .card .mk { position: absolute; left: 50%; top: 50%; width: 300px; margin-left: -150px; margin-top: -40px; text-align: center; }
+  .card .mk .stamp { font-size: 33px; padding: 12px 16px 9px; border-width: 4px; outline-width: 2px; outline-offset: 4px; background: var(--paper); letter-spacing: .06em; white-space: normal; }
+  .card .mk .stamp.red { outline: 0; }
+  .card .mk .stamp.plain { color: var(--soft); outline: 0; }
+  #ahead { position: absolute; left: 110px; top: 62px; font-size: 56px; }
+  #aseven { left: 110px; top: 800px; width: 1700px; height: 130px; display: flex; align-items: center; justify-content: space-between; font: 700 40px/1.15 var(--type); letter-spacing: -.03em; }
+  #aseven b { font-size: 100px; color: var(--red); }
+
+  /* 10 the table */
+  #sheet10 { left: 190px; top: 50px; width: 1540px; height: 890px; }
+  #sheet10 h2 { position: absolute; left: 140px; top: 38px; font: 700 48px/1.15 var(--type); letter-spacing: -.03em; }
+  .row { position: absolute; left: 140px; right: 60px; height: 98px; display: grid; grid-template-columns: 1fr 230px 300px; align-items: center; border-top: 3px solid var(--rule); font: 700 39px/1.1 var(--type); letter-spacing: -.03em; }
+  .row.top { height: 80px; border: 0; font: 700 25px/1.15 var(--stamp); font-stretch: 75%; letter-spacing: .1em; text-transform: uppercase; color: var(--soft); }
+  .row span:nth-child(n+2) { text-align: right; } .row:not(.top) span:nth-child(2) { font-size: 58px; }
+
+  /* 11 the script */
+  #term { position: absolute; left: 210px; top: 60px; width: 1500px; height: 520px; background: #171b2e; color: #e9eee0; padding: 34px 44px; font: 400 32px/1.5 Consolas, monospace; white-space: pre; box-shadow: 0 22px 50px rgba(50,34,8,.5); }
+  #term .ln { clip-path: inset(0 100% 0 0); }
+  #term .cmd { color: var(--marker); }
+  #ename { position: absolute; left: 0; right: 0; top: 660px; text-align: center; }
+  #ename .stamp { background: rgba(251,250,245,.55); font-size: 104px; }
+
+  /* over everything */
+  .ink { position: absolute; overflow: visible; pointer-events: none; }
+  #caps { position: absolute; z-index: 80; left: 0; right: 0; bottom: 26px; height: 84px; }
+  .cap { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); opacity: 0; white-space: nowrap; padding: 12px 26px; background: var(--bink); font: 700 40px/1.25 var(--quiet); color: #f3eedd; }
+  .cap .cw { position: relative; display: inline-block; padding: 0 6px; }
+  .cap .cw i { position: absolute; inset: 2px 0; background: var(--marker); transform: scaleX(0); transform-origin: left; }
+  .cap .cw span { position: relative; }
+  #tear { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; z-index: 70; opacity: 0; }
+  #lamp { position: absolute; inset: 0; z-index: 88; pointer-events: none; background: radial-gradient(ellipse at 50% 42%, rgba(60,40,8,0) 62%, rgba(50,32,6,.24) 100%); }
+  #grain { position: absolute; inset: -200px; z-index: 90; pointer-events: none; opacity: .07; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="156.414" data-width="1920" data-height="1080">
+
+  <div id="sc-hook" class="scene"><div class="cam" id="hcam">
+    <div class="sheet" id="hq"><span class="label" style="top:74px">Ask</span><p class="t big" id="hqt">What is the most an electric staff car may cost?</p><p class="t day" id="hday">As on today</p></div>
+    <div class="scan" id="hscan"><img src="assets/pages/order.png" alt=""><div id="sel"></div></div>
+    <div class="slip" id="hzero"><span class="n">0</span><span class="w">letters of text<br>inside this page</span></div>
+  </div></div>
+
+  <div id="sc-title" class="scene"><div class="cam" id="tcam"><div id="tw"><div class="stamp" id="tstamp">Still in Force</div><p class="t" id="tline">Find the rule for the day you ask about</p></div></div></div>
+
+  <div id="sc-rare" class="scene"><div class="cam" id="rcam">
+    <div id="rhead"><span class="t n" id="rn">0</span><span class="t w">of 686 different pages are only pictures.<br>They have no text inside.</span></div>
+    <div id="grid"></div>
+    <div class="slip t" id="rsix">6 of every 10 pages</div>
+  </div></div>
+
+  <div id="sc-reads" class="scene"><div class="cam" id="pcam">
+    <div class="scan" id="pscan"><img src="assets/pages/order.png" alt=""><div id="beam"></div></div>
+    <div class="sheet" id="pwords"><span class="label" style="top:28px">Patram</span><div class="in" id="pin"></div></div>
+    <div class="fact" id="f1" style="top:600px"><b>Number</b><span>16(17)/E.Coord/2025</span></div>
+    <div class="fact" id="f2" style="top:722px"><b>Date</b><span>10 November 2026</span></div>
+    <div class="fact old" id="f3" style="top:844px"><b>Changes</b><span>the order of 1 September 2022</span></div>
+  </div></div>
+
+  <div id="sc-test" class="scene"><div class="cam" id="qcam"><div class="sheet race">
+    <span class="label" style="top:58px">Test</span>
+    <h2 id="qh">40 new questions, asked once</h2><p class="sub" id="qs">Right answers. The same plain search each time. Only the reader changes.</p>
+    <div class="lane" id="q1" style="top:200px;--c:#1d3a96" data-n="24"><p class="who">Patram's reading of the pages<small>building questions: 57 of 80</small></p><div class="boxes"></div><p class="num"><span>0</span></p></div>
+    <div class="lane" id="q2" style="top:420px;--c:#a51d16" data-n="14"><p class="who">The text inside the PDFs<small>building questions: 27 of 80</small></p><div class="boxes"></div><p class="num"><span>0</span></p></div>
+    <div class="lane" id="q3" style="top:640px;--c:#3b4640" data-n="21"><p class="who">The reader built into Windows<small>building questions: 49 of 80</small></p><div class="boxes"></div><p class="num"><span>0</span></p></div>
+  </div></div></div>
+
+  <div id="sc-public" class="scene"><div class="cam" id="vcam"><div class="sheet race">
+    <span class="label" style="top:58px">Public</span>
+    <h2 id="vh">150 questions from ViDoSeek</h2><p class="sub" id="vs">A public benchmark of slides and reports. Right answers, marked by fixed rules.</p>
+    <div class="lane" id="g1" style="top:200px;--c:#1d3a96" data-n="89"><p class="who">Patram<small>right page cited: 116</small></p><div class="bar"><i></i></div><p class="num"><span>0</span></p></div>
+    <div class="lane" id="g2" style="top:420px;--c:#3b4640" data-n="50"><p class="who">The reader built into Windows<small>right page cited: 76</small></p><div class="bar"><i></i></div><p class="num"><span>0</span></p></div>
+    <div class="lane" id="g3" style="top:640px;--c:#a51d16" data-n="43"><p class="who">The text inside the PDFs<small>right page cited: 65</small></p><div class="bar"><i></i></div><p class="num"><span>0</span></p></div>
+  </div></div></div>
+
+  <div id="sc-laptop" class="scene"><div class="frame" id="lframe"><div class="lens"><div class="film" id="lfilm">
+<!--laptop--><video id="v-laptop-0" src="assets/footage/laptop.mp4" data-start="72.349" data-duration="3.200" data-media-start="0.200" data-playback-rate="0.219" data-track-index="5" muted playsinline></video>
+<video id="v-laptop-1" src="assets/footage/laptop.mp4" data-start="75.549" data-duration="2.950" data-media-start="0.900" data-playback-rate="0.942" data-track-index="5" muted playsinline></video>
+<video id="v-laptop-2" src="assets/footage/laptop.mp4" data-start="78.499" data-duration="1.950" data-media-start="3.680" data-playback-rate="0.974" data-track-index="5" muted playsinline></video>
+<video id="v-laptop-3" src="assets/footage/laptop.mp4" data-start="80.449" data-duration="3.713" data-media-start="5.580" data-playback-rate="0.706" data-track-index="5" muted playsinline></video><!--/laptop-->
+  </div></div></div></div>
+
+  <div id="sc-past" class="scene"><div class="frame" id="bframe"><div class="lens"><div class="film" id="bfilm">
+<!--past--><video id="v-past-0" src="assets/footage/past.mp4" data-start="83.562" data-duration="0.800" data-media-start="0.100" data-playback-rate="0.813" data-track-index="6" muted playsinline></video>
+<video id="v-past-1" src="assets/footage/past.mp4" data-start="84.362" data-duration="4.400" data-media-start="0.750" data-playback-rate="1.789" data-track-index="6" muted playsinline></video>
+<video id="v-past-2" src="assets/footage/past.mp4" data-start="88.762" data-duration="4.000" data-media-start="8.620" data-playback-rate="0.535" data-track-index="6" muted playsinline></video>
+<video id="v-past-3" src="assets/footage/past.mp4" data-start="92.762" data-duration="1.300" data-media-start="10.760" data-playback-rate="1.231" data-track-index="6" muted playsinline></video>
+<video id="v-past-4" src="assets/footage/past.mp4" data-start="94.062" data-duration="5.286" data-media-start="12.360" data-playback-rate="0.473" data-track-index="6" muted playsinline></video><!--/past-->
+    <div class="hl" id="bh" style="left:861px;top:448px;width:246px;height:18px"></div>
+  </div></div></div>
+    <div class="note red" id="bnote" style="left:850px;top:560px">Missing: the order of 27 March 2020</div>
+  </div>
+
+  <div id="sc-away" class="scene"><div class="cam" id="acam">
+    <h2 class="t" id="ahead">One order taken away, 10 times</h2><div id="cards"></div>
+    <div class="slip" id="aseven"><span>7 held back questions where the order<br>was never in the papers: named</span><b>0</b></div>
+  </div></div>
+
+  <div id="sc-fails" class="scene"><div class="frame" id="fframe"><div class="lens"><div class="film" id="ffilm">
+<!--ticket--><video id="v-ticket-0" src="assets/footage/ticket.mp4" data-start="114.110" data-duration="1.700" data-media-start="0.100" data-playback-rate="0.294" data-track-index="7" muted playsinline></video>
+<video id="v-ticket-1" src="assets/footage/ticket.mp4" data-start="115.810" data-duration="4.300" data-media-start="0.600" data-playback-rate="0.630" data-track-index="7" muted playsinline></video>
+<video id="v-ticket-2" src="assets/footage/ticket.mp4" data-start="120.110" data-duration="1.900" data-media-start="3.310" data-playback-rate="1.000" data-track-index="7" muted playsinline></video>
+<video id="v-ticket-3" src="assets/footage/ticket.mp4" data-start="122.010" data-duration="1.600" data-media-start="5.210" data-playback-rate="1.381" data-track-index="7" muted playsinline></video>
+<video id="v-ticket-4" src="assets/footage/ticket.mp4" data-start="123.610" data-duration="1.400" data-media-start="7.420" data-playback-rate="1.371" data-track-index="7" muted playsinline></video>
+<video id="v-ticket-5" src="assets/footage/ticket.mp4" data-start="125.010" data-duration="7.517" data-media-start="9.340" data-playback-rate="0.306" data-track-index="7" muted playsinline></video><!--/ticket-->
+    <div class="hl" id="fh1" style="left:772px;top:557px;width:378px;height:17px"></div>
+    <div class="hl" id="fh2" style="left:772px;top:642px;width:368px;height:17px"></div>
+  </div></div></div>
+    <div class="note" id="fyes" style="left:632px;top:408px">The app says: yes</div>
+    <div class="note red" id="fno" style="left:1130px;top:492px">The right answer: no</div>
+  </div>
+
+  <div id="sc-table" class="scene"><div class="cam" id="wcam"><div class="sheet" id="sheet10"><span class="label" style="top:52px">Result</span><h2>40 new questions, all six ways</h2></div></div></div>
+
+  <div id="sc-end" class="scene"><div class="cam" id="ecam"><div id="term"></div><div id="ename"><div class="stamp" id="estamp">Still in Force</div></div></div></div>
+
+  <canvas id="tear" width="1920" height="1080"></canvas>
+  <div id="caps"></div>
+  <div id="lamp"></div>
+  <div id="grain"></div>
+<!--sound--><audio id="vo-s1" src="assets/vo/s1.wav" data-start="0.45" data-duration="16.023" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s2" src="assets/vo/s2.wav" data-start="19.073" data-duration="9.946" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s3" src="assets/vo/s3.wav" data-start="29.769" data-duration="9.217" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s4" src="assets/vo/s4.wav" data-start="39.886" data-duration="19.693" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s5" src="assets/vo/s5.wav" data-start="60.429" data-duration="11.72" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s6" src="assets/vo/s6.wav" data-start="73.049" data-duration="10.514" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s7" src="assets/vo/s7.wav" data-start="84.062" data-duration="14.586" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s8" src="assets/vo/s8.wav" data-start="99.398" data-duration="14.512" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s9" src="assets/vo/s9.wav" data-start="114.81" data-duration="16.917" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s10" src="assets/vo/s10.wav" data-start="132.577" data-duration="14.59" data-track-index="20" data-volume="1"></audio>
+<audio id="vo-s11" src="assets/vo/s11.wav" data-start="148.017" data-duration="6.497" data-track-index="20" data-volume="1"></audio>
+<audio id="music" src="assets/music/bed.wav" data-start="0" data-duration="156.414" data-track-index="21" data-volume="0.9" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 1}, {&quot;t&quot;: 0.15, &quot;v&quot;: 1}, {&quot;t&quot;: 0.45, &quot;v&quot;: 0.26}, {&quot;t&quot;: 16.473, &quot;v&quot;: 0.26}, {&quot;t&quot;: 16.923, &quot;v&quot;: 1}, {&quot;t&quot;: 18.773, &quot;v&quot;: 1}, {&quot;t&quot;: 19.073, &quot;v&quot;: 0.26}, {&quot;t&quot;: 154.514, &quot;v&quot;: 0.26}, {&quot;t&quot;: 154.964, &quot;v&quot;: 1}]}]}"></audio>
+<audio id="fx0" src="assets/sfx/typing.mp3" data-start="0.5" data-duration="1.5" data-track-index="30" data-volume="0.35"></audio>
+<audio id="fx1" src="assets/sfx/whoosh.mp3" data-start="5.65" data-duration="0.575" data-track-index="31" data-volume="0.5"></audio>
+<audio id="fx2" src="assets/sfx/click-soft.mp3" data-start="9.05" data-duration="0.366" data-track-index="32" data-volume="0.5"></audio>
+<audio id="fx3" src="assets/sfx/error.mp3" data-start="13.45" data-duration="1.62" data-track-index="33" data-volume="0.3"></audio>
+<audio id="fx4" src="assets/sfx/whoosh-cinematic.mp3" data-start="16.573" data-duration="3.0" data-track-index="34" data-volume="0.5"></audio>
+<audio id="fx5" src="assets/sfx/impact-bass-1.mp3" data-start="17.243" data-duration="2.116" data-track-index="35" data-volume="0.8"></audio>
+<audio id="fx6" src="assets/sfx/whoosh.mp3" data-start="18.423" data-duration="0.575" data-track-index="36" data-volume="0.5"></audio>
+<audio id="fx7" src="assets/sfx/typing.mp3" data-start="20.673" data-duration="1.5" data-track-index="37" data-volume="0.3"></audio>
+<audio id="fx8" src="assets/sfx/pop.mp3" data-start="25.073" data-duration="0.72" data-track-index="38" data-volume="0.5"></audio>
+<audio id="fx9" src="assets/sfx/whoosh-short.mp3" data-start="29.069" data-duration="0.575" data-track-index="39" data-volume="0.55"></audio>
+<audio id="fx10" src="assets/sfx/click.mp3" data-start="34.569" data-duration="0.366" data-track-index="40" data-volume="0.45"></audio>
+<audio id="fx11" src="assets/sfx/click.mp3" data-start="35.469" data-duration="0.366" data-track-index="41" data-volume="0.45"></audio>
+<audio id="fx12" src="assets/sfx/click.mp3" data-start="36.769" data-duration="0.366" data-track-index="42" data-volume="0.45"></audio>
+<audio id="fx13" src="assets/sfx/whoosh.mp3" data-start="39.186" data-duration="0.575" data-track-index="43" data-volume="0.5"></audio>
+<audio id="fx14" src="assets/sfx/pop.mp3" data-start="47.586" data-duration="0.72" data-track-index="44" data-volume="0.5"></audio>
+<audio id="fx15" src="assets/sfx/pop.mp3" data-start="53.086" data-duration="0.72" data-track-index="45" data-volume="0.45"></audio>
+<audio id="fx16" src="assets/sfx/pop.mp3" data-start="58.286" data-duration="0.72" data-track-index="46" data-volume="0.45"></audio>
+<audio id="fx17" src="assets/sfx/whoosh-cinematic.mp3" data-start="72.349" data-duration="3.0" data-track-index="47" data-volume="0.5"></audio>
+<audio id="fx18" src="assets/sfx/key-press.mp3" data-start="75.549" data-duration="0.4" data-track-index="48" data-volume="0.4"></audio>
+<audio id="fx19" src="assets/sfx/impact-bass-2.mp3" data-start="78.799" data-duration="2.592" data-track-index="49" data-volume="0.45"></audio>
+<audio id="fx20" src="assets/sfx/whoosh-short.mp3" data-start="84.362" data-duration="0.575" data-track-index="50" data-volume="0.4"></audio>
+<audio id="fx21" src="assets/sfx/impact-bass-1.mp3" data-start="88.862" data-duration="2.116" data-track-index="51" data-volume="0.65"></audio>
+<audio id="fx22" src="assets/sfx/ping.mp3" data-start="94.062" data-duration="1.32" data-track-index="52" data-volume="0.3"></audio>
+<audio id="fx23" src="assets/sfx/whoosh.mp3" data-start="98.748" data-duration="0.575" data-track-index="53" data-volume="0.5"></audio>
+<audio id="fx24" src="assets/sfx/impact-bass-2.mp3" data-start="104.398" data-duration="2.592" data-track-index="54" data-volume="0.45"></audio>
+<audio id="fx25" src="assets/sfx/error.mp3" data-start="106.698" data-duration="1.62" data-track-index="55" data-volume="0.3"></audio>
+<audio id="fx26" src="assets/sfx/click.mp3" data-start="113.198" data-duration="0.366" data-track-index="56" data-volume="0.4"></audio>
+<audio id="fx27" src="assets/sfx/whoosh-cinematic.mp3" data-start="114.11" data-duration="3.0" data-track-index="57" data-volume="0.45"></audio>
+<audio id="fx28" src="assets/sfx/error.mp3" data-start="122.81" data-duration="1.62" data-track-index="58" data-volume="0.35"></audio>
+<audio id="fx29" src="assets/sfx/click-soft.mp3" data-start="125.11" data-duration="0.366" data-track-index="59" data-volume="0.5"></audio>
+<audio id="fx30" src="assets/sfx/whoosh.mp3" data-start="131.927" data-duration="0.575" data-track-index="60" data-volume="0.5"></audio>
+<audio id="fx31" src="assets/sfx/click.mp3" data-start="137.677" data-duration="0.366" data-track-index="61" data-volume="0.4"></audio>
+<audio id="fx32" src="assets/sfx/click.mp3" data-start="141.277" data-duration="0.366" data-track-index="62" data-volume="0.4"></audio>
+<audio id="fx33" src="assets/sfx/whoosh-short.mp3" data-start="147.367" data-duration="0.575" data-track-index="63" data-volume="0.5"></audio>
+<audio id="fx34" src="assets/sfx/typing.mp3" data-start="149.417" data-duration="1.5" data-track-index="64" data-volume="0.35"></audio>
+<audio id="fx35" src="assets/sfx/impact-bass-1.mp3" data-start="152.187" data-duration="2.116" data-track-index="65" data-volume="0.75"></audio>
+<audio id="fx36" src="assets/sfx/chime.mp3" data-start="152.267" data-duration="2.5" data-track-index="66" data-volume="0.3"></audio>
+<audio id="fx37" src="assets/sfx/whoosh-short.mp3" data-start="59.779" data-duration="0.575" data-track-index="67" data-volume="0.5"></audio><!--/sound-->
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  const D = window.D, C = D.cues, $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+  const S = (k) => D.scenes[k][0], E = (k) => D.scenes[k][1], NS = 'http://www.w3.org/2000/svg';
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const rng = (seed) => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const make = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+  // ---- small helpers ----
+  function typed(el, t, per) {
+    const text = el.textContent; el.textContent = '';
+    const cs = [...text].map((c) => { const s = make('span', 'ch', c); el.append(s); return s; });
+    tl.to(cs, { opacity: 1, duration: 0.01, stagger: per, ease: 'none' }, t);
+  }
+  function thud(el, t, turn) { tl.fromTo(el, { opacity: 0, scale: 2.1, rotation: turn - 7 }, { opacity: 1, scale: 1, rotation: turn, duration: 0.26, ease: 'power4.in' }, t); }
+  function count(el, t, d, to) { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: 'power2.out', onUpdate() { el.textContent = Math.round(o.v); } }, t); }
+  function ring(target, color, t, seed, pad = 16) {
+    const w = target.offsetWidth, h = target.offsetHeight, r = rng(seed), W = w + pad * 2, H = h + pad * 2, svg = document.createElementNS(NS, 'svg'), p = document.createElementNS(NS, 'path'), pts = [];
+    svg.setAttribute('class', 'ink'); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.style.cssText = `left:${-pad}px;top:${-pad}px;width:${W}px;height:${H}px`;
+    for (let i = 0; i <= 34; i++) { const a = -2.3 + (i / 34) * (Math.PI * 2 + 0.5), k = 1 + (r() - 0.5) * 0.05 + (i > 30 ? 0.05 : 0); pts.push(`${(W / 2 + Math.cos(a) * (W / 2 - 4) * k).toFixed(1)},${(H / 2 + Math.sin(a) * (H / 2 - 4) * k).toFixed(1)}`); }
+    p.setAttribute('d', 'M' + pts.join(' L')); p.setAttribute('fill', 'none'); p.setAttribute('stroke', color); p.setAttribute('stroke-width', 7); p.setAttribute('stroke-linecap', 'round');
+    svg.append(p); if (getComputedStyle(target).position === 'static') target.style.position = 'relative'; target.append(svg);
+    const L = p.getTotalLength(); p.style.strokeDasharray = `${L} ${L}`; p.style.strokeDashoffset = L;
+    tl.to(p, { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, t);
+  }
+  function drift(el, k, from = 1, to = 1.035) { tl.fromTo(el, { scale: from }, { scale: to, duration: E(k) - S(k) + 0.6, ease: 'none', immediateRender: false }, S(k) - 0.3); }
+  const show = (k, t) => tl.set('#sc-' + k, { opacity: 1 }, t), hide = (k, t) => tl.set('#sc-' + k, { opacity: 0 }, t);
+  const has = (k) => !!D.scenes[k];
+
+  // ---- the ways from one scene to the next ----
+  const tears = [];
+  function torn(a, b, colour) { const t = S(b) - 0.45; tears.push({ t, d: 0.9, colour }); show(b, t + 0.45); hide(a, t + 0.45); }
+  function push(a, b) {
+    const t = S(b) - 0.3; show(b, t);
+    tl.fromTo('#sc-' + b, { x: 1920 }, { x: 0, duration: 0.6, ease: 'power3.inOut', immediateRender: false }, t);
+    tl.to('#sc-' + a, { x: -1920, duration: 0.6, ease: 'power3.inOut' }, t); hide(a, t + 0.62);
+  }
+  function lift(a, b) {
+    const t = S(b) - 0.3; show(b, t); tl.set('#sc-' + a, { zIndex: 5 }, t);
+    tl.to('#sc-' + a, { y: -1120, rotation: -3, duration: 0.62, ease: 'power3.in' }, t); hide(a, t + 0.64);
+  }
+  function fade(a, b) {
+    const t = S(b) - 0.3; tl.fromTo('#sc-' + b, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: 'sine.inOut', immediateRender: false }, t);
+    tl.set('#sc-' + b, { zIndex: 4 }, t); hide(a, t + 0.52);
+  }
+
+  // ---- 1 the clerk ----
+  tl.set('#sc-hook', { opacity: 1 }, 0);
+  drift('#hcam', 'hook', 1, 1.03);
+  tl.from('#hq', { x: -900, rotation: -3, duration: 0.7, ease: 'power3.out' }, 0.05);
+  typed($('#hqt'), 0.5, 0.04);
+  tl.from('#hday', { opacity: 0, x: -30, duration: 0.35, ease: 'power2.out' }, C.h_ask + 0.5);
+  tl.fromTo('#hscan', { y: 1200, rotation: 9 }, { y: 0, rotation: 1.4, duration: 0.8, ease: 'power3.out' }, C.h_page);
+  tl.fromTo('#sel', { scaleX: 0, scaleY: 0, opacity: 1 }, { scaleX: 1, scaleY: 1, duration: 1.0, ease: 'power2.inOut' }, C.h_try);
+  tl.to('#sel', { opacity: 0, duration: 0.12, repeat: 5, yoyo: true, ease: 'none' }, C.h_empty - 0.3);
+  tl.from('#hzero', { y: 420, opacity: 0, duration: 0.5, ease: 'back.out(1.4)' }, C.h_empty - 0.35);
+  ring($('#hzero .n'), '#a51d16', C.h_empty + 0.25, 4, 22);
+  tl.fromTo('#hscan img', { filter: 'grayscale(0) contrast(1) brightness(1)' }, { filter: 'grayscale(1) contrast(.7) brightness(1.05)', duration: 0.6, immediateRender: false }, C.h_pic - 0.2);
+  // into the name: straight through the page
+  const T1 = S('title');
+  tl.to('#hcam', { scale: 2.3, x: -700, opacity: 0, duration: 0.42, ease: 'power3.in', overwrite: 'auto' }, T1 - 0.3);
+  show('title', T1 - 0.02); hide('hook', T1 + 0.14);
+  tl.set('#sc-hook', { zIndex: 3 }, T1 - 0.3);
+
+  // ---- 2 the name ----
+  thud('#tstamp', T1 + 0.18, -4);
+  tl.fromTo('#tcam', { y: 0 }, { y: 7, duration: 0.05, repeat: 3, yoyo: true, ease: 'none' }, T1 + 0.44);
+  tl.from('#tline', { y: 40, opacity: 0, duration: 0.45, ease: 'power3.out' }, T1 + 0.6);
+  tl.to('#tw', { scale: 1.05, duration: 2.2, ease: 'none' }, T1);
+
+  // ---- 3 not rare ----
+  torn('title', 'rare', 0);
+  const grid = $('#grid'), cells = [], r3 = rng(23);
+  for (let i = 0; i < 686; i++) { const c = make('i'); grid.append(c); cells.push(c); }
+  const order = cells.map((c) => [r3(), c]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+  tl.from(cells, { opacity: 0, y: -26, duration: 0.3, ease: 'power2.out', stagger: { amount: 0.9, from: 'start' } }, S('rare') - 0.05);
+  tl.to(order.slice(0, 410), { backgroundColor: '#8b7850', borderColor: '#6d5c38', duration: 0.12, ease: 'none', stagger: { amount: C.r_six - C.r_count + 0.2 } }, C.r_count);
+  count($('#rn'), C.r_count, C.r_six - C.r_count + 0.4, 410);
+  thud('#rsix', C.r_six + 0.5, -2);
+  tl.set('#rsix', { xPercent: -50, x: 0 }, 0);
+  drift('#rcam', 'rare');
+
+  // ---- 4 Patram reads ----
+  push('rare', 'reads');
+  const read = (D.read[0] || '').replace(/```\w*|\*\*|##\s?/g, '').split('\n').filter((s) => s.trim()).slice(0, 12), box = $('#pin');
+  const text = read.join('\n').slice(0, 640).split('\n');
+  text.forEach((s) => box.append(make('p', 'ln', s)));
+  drift('#pcam', 'reads', 1, 1.025);
+  tl.fromTo('#beam', { y: -100 }, { y: 905, duration: C.p_old - C.p_words + 1.4, ease: 'none' }, C.p_words - 0.3);
+  tl.to('#pwords .ln', { clipPath: 'inset(0 0% 0 0)', duration: 0.42, ease: 'none', stagger: (C.p_old - C.p_words + 0.6) / text.length }, C.p_words);
+  [['#f1', C.p_num], ['#f2', C.p_date], ['#f3', C.p_old]].forEach(([f, t]) => tl.from(f, { x: 1000, duration: 0.5, ease: 'power3.out' }, t));
+  tl.fromTo('#f3 span', { backgroundSize: '0% 100%' }, { backgroundSize: '100% 100%', duration: 0.6, ease: 'power2.inOut' }, C.p_old + 0.6);
+
+  // ---- 5 the test ----
+  torn('reads', 'test', 1);
+  drift('#qcam', 'test', 1, 1.025);
+  tl.from('#qh', { y: 30, opacity: 0, duration: 0.45, ease: 'power3.out' }, S('test') + 0.1);
+  tl.from('#qs', { opacity: 0, duration: 0.5, ease: 'sine.out' }, C.t_forty + 0.5);
+  function lane(id, enter, hit) {
+    const l = $(id), n = +l.dataset.n, b = l.querySelector('.boxes');
+    for (let i = 0; i < 40; i++) b.append(make('i', i < n ? 'on' : ''));
+    tl.from(l, { x: -120, opacity: 0, duration: 0.45, ease: 'power3.out' }, S('test') + 0.25 + 0.14 * id.slice(2));
+    tl.fromTo(l.querySelector('.who'), { x: 0 }, { x: 16, duration: 0.2, repeat: 1, yoyo: true, ease: 'power2.out' }, enter);
+    tl.fromTo(l.querySelectorAll('.on'), { '--f': 0 }, { '--f': 1, duration: 0.2, ease: 'power2.out', stagger: 0.85 / n }, hit - 0.25);
+    tl.from(l.querySelector('.num'), { opacity: 0, duration: 0.15 }, hit - 0.25); count(l.querySelector('.num span'), hit - 0.25, 1.0, n);
+  }
+  lane('#q1', C.t_pat, C.t_24); lane('#q2', C.t_pdf, C.t_14); lane('#q3', C.t_win, C.t_21);
+  ring($('#q1 .num span'), '#1d3a96', C.t_24 + 0.9, 12, 14); ring($('#q2 .num span'), '#a51d16', C.t_14 + 0.9, 14, 14);
+
+  // ---- 6 the app, today ----
+  const before = has('public') ? 'public' : 'test';
+  if (has('public')) {
+    push('test', 'public'); drift('#vcam', 'public', 1, 1.025);
+    [['#g1', C.v_1, C.v_89], ['#g2', C.v_2, C.v_50], ['#g3', C.v_3, C.v_43]].forEach(([id, enter, hit]) => {
+      const l = $(id), n = +l.dataset.n, b = l.querySelector('.bar i'); b.style.width = (n / 150) * 100 + '%';
+      tl.from(l, { x: -120, opacity: 0, duration: 0.4, ease: 'power3.out' }, S('public') + 0.3 + 0.14 * id.slice(2));
+      tl.fromTo(l.querySelector('.who'), { x: 0 }, { x: 16, duration: 0.2, repeat: 1, yoyo: true, ease: 'power2.out' }, enter);
+      tl.from(b, { scaleX: 0, duration: 0.9, ease: 'power2.out' }, hit - 0.2); tl.from(l.querySelector('.num'), { opacity: 0, duration: 0.15 }, hit - 0.2); count(l.querySelector('.num span'), hit - 0.2, 0.9, n);
+    });
+    ring($('#g1 .num span'), '#1d3a96', C.v_89 + 0.8, 19, 14);
+  }
+  torn(before, 'laptop', 0);
+  const BASE = 1588 / 1440;
+  function cam(film, t, zoom, x, y, d, ease = 'power2.inOut') {      // the point x, y of the recording comes to the middle
+    const s = BASE * zoom, px = Math.min(0, Math.max(1588 - 1440 * s, 794 - x * s)), py = Math.min(0, Math.max(888 - 810 * s, 444 - y * s));
+    tl.to(film, { scale: s, x: px, y: py, duration: d, ease }, t);
+  }
+  ['#lfilm', '#bfilm', '#ffilm'].forEach((f) => tl.set(f, { scale: BASE, x: 0, y: 0 }, 0));
+  tl.from('#lframe', { rotationX: 16, y: 220, scale: 0.9, transformPerspective: 1600, duration: 0.8, ease: 'power3.out' }, S('laptop'));
+  cam('#lfilm', C.l_ask - 0.2, 1.42, 700, 170, 0.9);
+  cam('#lfilm', C.l_ans - 0.5, 1.36, 560, 460, 0.9);
+  cam('#lfilm', C.l_par - 0.4, 1.7, 1010, 480, 1.0);
+  cam('#lfilm', E('laptop') - 0.35, 1, 720, 405, 0.6);
+
+  // ---- 7 the app, 2021 ----
+  fade('laptop', 'past');
+  cam('#bfilm', C.b_drag - 0.35, 1.3, 760, 330, 0.8);
+  cam('#bfilm', C.b_stop - 0.25, 1.3, 560, 430, 0.8);
+  tl.fromTo('#bframe', { x: 0 }, { x: 9, duration: 0.05, repeat: 5, yoyo: true, ease: 'none' }, C.b_stop + 0.02);
+  thud('#bnote', C.b_miss - 0.2, -2);
+  tl.to('#bnote', { x: 1100, duration: 0.4, ease: 'power2.in' }, C.b_page - 0.45);
+  cam('#bfilm', C.b_page - 0.4, 1.75, 1000, 470, 1.2);
+  tl.fromTo('#bh', { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: 'power2.out' }, C.b_names);
+  tl.fromTo('#bframe', { scale: 1 }, { scale: 1.02, duration: E('past') - C.b_names, ease: 'none', immediateRender: false }, C.b_names);
+
+  // ---- 8 one order taken away ----
+  lift('past', 'away');
+  const cards = $('#cards'), kinds = ['named', 'none', 'named', 'named', 'anyway', 'named', 'none', 'named', 'anyway', 'none'];
+  const NOTE = { named: ['stamp', 'Missing one named'], anyway: ['stamp red', 'Answered anyway'], none: ['stamp plain', 'No answer, no name'] };
+  kinds.forEach((k, i) => {
+    const c = make('div', 'card'), rows = make('div', 'rows'), gone = make('div', 'gone'), mk = make('div', 'mk'), st = make('div', NOTE[k][0], NOTE[k][1]);
+    for (let j = 0; j < 9; j++) rows.append(make('i'));
+    mk.append(st); c.append(make('span', 'no', String(i + 1)), rows, gone, mk); cards.append(c);
+    tl.from(c, { y: 700, rotation: (i % 2 ? 8 : -8), duration: 0.5, ease: 'power3.out' }, S('away') + 0.05 + i * 0.06);
+    tl.from(gone, { scaleX: 0, transformOrigin: i % 2 ? 'right' : 'left', duration: 0.3, ease: 'power2.inOut' }, C.a_ten + 0.35 + i * 0.09);
+  });
+  const by = (k) => $$('.card .stamp').filter((s, i) => kinds[i] === k);
+  by('named').forEach((s, i) => thud(s, C.a_five - 0.25 + i * 0.17, i % 2 ? 3 : -4));
+  by('anyway').forEach((s, i) => thud(s, C.a_twice + i * 0.25, i % 2 ? -3 : 4));
+  by('none').forEach((s, i) => tl.from(s, { opacity: 0, duration: 0.3 }, C.a_twice + 0.9 + i * 0.1));
+  tl.from('#ahead', { y: -80, opacity: 0, duration: 0.45, ease: 'power3.out' }, S('away') + 0.15);
+  tl.from('#aseven', { y: 320, duration: 0.55, ease: 'power3.out' }, C.a_none);
+  ring($('#aseven b'), '#a51d16', C.a_zero, 31, 16);
+  drift('#acam', 'away', 1, 1.02);
+
+  // ---- 9 where it fails ----
+  torn('away', 'fails', 1);
+  cam('#ffilm', C.f_ask - 0.3, 1.42, 700, 170, 0.9);
+  cam('#ffilm', C.f_yes - 0.5, 1.3, 520, 450, 0.8);
+  tl.from('#fyes', { x: 1600, duration: 0.45, ease: 'power3.out' }, C.f_yes - 0.1);
+  thud('#fno', C.f_no - 0.2, -2);
+  tl.to(['#fyes', '#fno'], { x: 1600, duration: 0.4, ease: 'power2.in', stagger: 0.06 }, C.f_later - 0.35);
+  cam('#ffilm', C.f_later - 0.3, 1.75, 990, 610, 1.5);
+  tl.fromTo('#fh1', { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: 'power2.out' }, C.f_later + 1.0);
+  tl.fromTo('#fh2', { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: 'power2.out' }, Math.max(C.f_all, C.f_later + 1.5));
+  cam('#ffilm', C.f_doubt - 0.6, 1.0, 720, 405, 1.2);
+  cam('#ffilm', C.f_shows - 0.1, 1.12, 900, 500, E('fails') - C.f_shows + 0.4, 'sine.inOut');
+
+  // ---- 10 all six ways ----
+  push('fails', 'table');
+  const rows = [['Newest order first', 27, 4], ['Ledger, our idea', 25, 6], ['Plain search', 24, 6], ['Plain search, Windows reader', 21, 5], ['Plain search, text inside the PDFs', 14, 5], ['All pages in one question', 12, 7]], sh = $('#sheet10');
+  const line = (cells, top, cls) => { const r = make('div', 'row' + cls); r.style.top = top + 'px'; cells.forEach((c) => r.append(make('span', '', c))); sh.append(r); return r; };
+  const headRow = line(['', 'Right, of 40', 'Used an ended rule'], 110, ' top');
+  tl.from(headRow, { opacity: 0, duration: 0.3 }, S('table') + 0.2);
+  const lines = rows.map((r, i) => line(r, 196 + i * 106, ''));
+  tl.from(lines, { opacity: 0, x: -70, duration: 0.4, ease: 'power3.out', stagger: 0.11 }, S('table') + 0.25);
+  [[1, C.w_25], [2, C.w_25 + 0.7], [0, C.w_newest]].forEach(([i, t]) => tl.fromTo(lines[i].children[1], { scale: 1 }, { scale: 1.35, transformOrigin: 'right center', duration: 0.25, repeat: 1, yoyo: true, ease: 'power2.out' }, t));
+  drift('#wcam', 'table', 1, 1.03);
+
+  // ---- 11 the script and the name ----
+  torn('table', 'end', 0);
+  const term = $('#term'), out = ['$ python reproduce.py', ...D.term];
+  out.forEach((s, i) => term.append(make('div', 'ln' + (i ? '' : ' cmd'), s || ' ')));
+  tl.to('#term .cmd', { clipPath: 'inset(0 0% 0 0)', duration: 0.5, ease: 'steps(21)' }, S('end') + 0.3);
+  tl.to('#term .ln:not(.cmd)', { clipPath: 'inset(0 0% 0 0)', duration: 0.12, ease: 'none', stagger: 0.13 }, S('end') + 0.95);
+  thud('#estamp', C.e_name, -3);
+  drift('#ecam', 'end', 1, 1.03);
+  tl.to('#root', { opacity: 1, duration: 0.01 }, D.total - 0.02);
+
+  // ---- a torn sheet drawn on the graphics card, crossing the picture ----
+  const cv = $('#tear'), gl = cv.getContext('webgl', { preserveDrawingBuffer: true, premultipliedAlpha: false });
+  let U = null;
+  if (gl) {
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s)); return s; };
+    const pg = gl.createProgram();
+    gl.attachShader(pg, sh(gl.VERTEX_SHADER, 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0,1);}'));
+    gl.attachShader(pg, sh(gl.FRAGMENT_SHADER, `precision highp float;varying vec2 v;uniform float k,m;
+      float h(vec2 a){return fract(sin(dot(a,vec2(127.1,311.7)))*43758.5453);}
+      float n(vec2 a){vec2 i=floor(a),f=fract(a);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+      float f5(vec2 a){float s=0.,w=.5;for(int i=0;i<5;i++){s+=w*n(a);a*=2.07;w*=.5;}return s;}
+      void main(){float x=v.x+(v.y-.5)*.16;float e=(f5(vec2(v.y*9.,m*7.+1.))-.5)*.10,g=(f5(vec2(v.y*9.,m*7.+5.))-.5)*.10;
+        float a=smoothstep(0.,.5,k)*1.5-.22,b=smoothstep(.5,1.,k)*1.5-.22;float L=a+e-x,R=x-b-g;float d=min(L,R);
+        if(d<-.03)discard;vec3 paper=mix(vec3(.953,.933,.867),vec3(.863,.91,.82),m);paper*=.97+.05*f5(v*vec2(260.,150.));
+        float line=smoothstep(.0012,.0,abs(fract(v.y*18.)-.5)/18.);paper=mix(paper,paper*.86,line*.8);
+        if(d<.0){gl_FragColor=vec4(0.12,0.08,0.02,(1.+d/.03)*.34);}else{gl_FragColor=vec4(d<.007?vec3(1.,.995,.97):paper,1.);}}`));
+    gl.linkProgram(pg); gl.useProgram(pg);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+    const at = gl.getAttribLocation(pg, 'p'); gl.enableVertexAttribArray(at); gl.vertexAttribPointer(at, 2, gl.FLOAT, false, 0, 0);
+    U = { k: gl.getUniformLocation(pg, 'k'), m: gl.getUniformLocation(pg, 'm') };
+  }
+  function tearAt(t) {
+    const x = tears.find((x) => t >= x.t && t < x.t + x.d);
+    cv.style.opacity = x && gl ? 1 : 0;
+    if (!x || !gl) return;
+    gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform1f(U.k, (t - x.t) / x.d); gl.uniform1f(U.m, x.colour); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  }
+
+  // ---- the words as they are spoken ----
+  const groups = []; let cur = [];
+  D.words.forEach((w, i) => {
+    const nx = D.words[i + 1]; cur.push(w);
+    if (nx && nx.l === w.l && !/[.?!]$/.test(w.w) && !(/,$/.test(w.w) && cur.length >= 4 && !/[.?!]$/.test(nx.w))) return;
+    // a long piece is cut into even parts, so no caption ends up with one lone word
+    const parts = Math.ceil(cur.length / 8), size = Math.ceil(cur.length / parts);
+    for (let k = 0; k < cur.length; k += size) groups.push(cur.slice(k, k + size));
+    cur = [];
+  });
+  groups.forEach((g, gi) => {
+    const c = make('div', 'cap'), nx = groups[gi + 1], a = g[0].s - 0.06, last = g[g.length - 1], b = Math.min(nx ? nx[0].s - 0.1 : last.e + 0.6, last.e + 0.6);
+    g.forEach((w) => { const s = make('span', 'cw'); s.append(make('i'), make('span', '', w.w)); c.append(s, ' '); });
+    $('#caps').append(c);
+    tl.set(c, { opacity: 1 }, a); tl.set(c, { opacity: 0 }, Math.max(a + 0.25, b));
+    g.forEach((w, k) => {
+      const s = c.children[k], e = g[k + 1] ? g[k + 1].s : w.e + 0.1;
+      tl.set(s.firstChild, { scaleX: 1 }, Math.max(a, w.s));
+      tl.set(s.lastChild, { color: '#171b2e' }, Math.max(a, w.s)); tl.set(s.lastChild, { color: '#f3eedd' }, Math.max(e, w.s + 0.12));
+      tl.set(s.firstChild, { scaleX: 0 }, Math.max(e, w.s + 0.12));
+    });
+  });
+
+  // ---- the lamp and the stamp breathe with the music ----
+  const drv = { t: 0 }, grain = $('#grain'), lamp = $('#lamp');
+  tl.to(drv, { t: D.total, duration: D.total, ease: 'none', onUpdate() {
+    const t = drv.t, f = Math.round(t * D.fps), e = D.env[Math.min(D.env.length - 1, f)] || 0;
+    let p = 0; for (const b of D.beats) { if (b > t) break; if (t - b < 0.6) p = Math.max(p, Math.exp(-(t - b) / 0.16)); }
+    lamp.style.opacity = (1 - 0.28 * e - 0.22 * p).toFixed(3);
+    ['#tstamp', '#estamp'].forEach((s) => { $(s).style.outlineOffset = 9 + 7 * p + 4 * e + 'px'; });
+    grain.style.transform = `translate(${((f * 37) % 200) - 100}px, ${((f * 53) % 200) - 100}px)`;
+    tearAt(t);
+  } }, 0);
+
+  window.__timelines.main = tl;
+})();
+</script>
+</body>
+</html>

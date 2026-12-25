@@ -1,0 +1,121 @@
+id|chain|kind|as_of|question|answer|must|stale|source|missing
+N01|laptops|replaced||What is the most a laptop for an eligible officer may cost?|Rs 1,50,000 plus taxes (Rs 1,80,000 if more than 40% is made in India)|150000|70000~80000|doe_211:1|
+N02|laptops|replaced||What is the price ceiling for an official laptop with more than 40% Make in India content?|Rs 1,80,000 plus taxes|180000|130000|doe_211:1|
+N03|laptops|replaced||After how many years of use does an officer keep the official laptop?|Four years|4 years|5 years|doe_211:2|
+N04|laptops|replaced||Must an officer pay 10% of the original cost to keep the laptop after four years?|No, the officer keeps it after four years|^no|^yes|doe_211:2|
+N05|laptops|replaced||What share of officers in Pay Levels 8 to 11 may normally be given a laptop?|50% of the sanctioned strength|50%||doe_211:1|
+N06|laptops|replaced||What share of officers in Pay Level 12 and above may be given a laptop?|100% of the sanctioned strength|100%||doe_211:1|
+N07|cars|replaced||What is the monthly fuel limit for one staff car?|250 litres|250||doe_153:5|
+N08|cars|replaced||How much does an entitled officer pay per month for limited private use of the staff car?|Rs 3,000|3000||doe_153:5|
+N09|cars|replaced||What is charged per kilometre when private use of a staff car goes beyond 500 km in a month?|Rs 24 per km|24||doe_153:5|
+N10|rent|replaced||What is the house rent allowance rate today in an X class city?|30% of basic pay, because dearness allowance has crossed 50%|30%|24%~27%|doe_109:5,doe_031:1|
+N11|rent|replaced||What is the house rent allowance rate today in a Y class city?|20% of basic pay, because dearness allowance has crossed 50%|20%|16%~18%|doe_109:5,doe_031:1|
+N12|rent|replaced||What is the house rent allowance rate today in a Z class city?|10% of basic pay, because dearness allowance has crossed 50%|10%|8%~9%|doe_109:5,doe_031:1|
+N13|rent|replaced||For how long can rent be reimbursed when an official stays in a government guest house after a transfer?|Up to six months|6 months||doe_109:8|
+N14|rent|replaced||For how many days of leave does house rent allowance continue at the same rate?|180 days|180||doe_109:9|
+N15|rent|replaced||A husband and wife are both government servants living in a hired house. Who gets house rent allowance?|Both, as per their entitlement|both|only one|doe_109:8|
+N16|dearness|replaced||What is the dearness allowance rate today for employees on the 7th Pay Commission scales?|63% of basic pay|63%|60%~58%~55%|doe_031:1|
+N17|dearness|replaced||How is a fraction of 50 paise or more treated in a dearness allowance payment?|It is rounded to the next higher rupee|higher rupee~next rupee||doe_031:1|
+N18|tickets|replaced||Can an employee travel on official tour by an airline other than Air India?|Yes, by any airline, with tickets bought from the three authorised agents|^yes|^no|doe_004:2,doe_005:1|
+N19|tickets|replaced||Which travel agents may sell air tickets on Government account?|Balmer Lawrie, Ashok Travels and Tours, and IRCTC|balmer&ashok&irctc~railway catering||doe_004:1|
+N20|tickets|replaced||Within what time after the journey must the employee give the certificate for the air ticket?|72 hours|72 hours|7 days|doe_004:2|
+N21|tickets|replaced||Do official air tickets still earn mileage points?|No, no mileage points are generated|^no|^yes|doe_004:2|
+N22|tickets|replaced||How many days before travel are employees encouraged to book flight tickets?|At least 21 days|21||doe_004:1|
+N23|tickets|replaced||Can an air ticket on Government account be bought directly from the airline?|No, only from the three authorised travel agents|^no|^yes|doe_004:1|
+N24|tickets|replaced||What fee is paid to the travel agent for booking an official air ticket?|None|none~no agency~no fee~no charge~nil~no convenience|100 per ticket~300 per ticket|doe_004:1|
+N25|tickets|replaced||Within how many days must a ministry clear the dues of the travel agent?|30 days from completion of the journey|30 days||doe_004:2|
+N26|tickets|replaced||What does an employee have to submit for a flight booked less than 72 hours before travel?|A self declared justification|justification||doe_004:1|
+N27|advances|replaced||What is the largest computer advance a government employee can get?|Rs 50,000 or the actual price, whichever is lower|50000||doe_002:2|
+N28|advances|replaced||How many times in a career can the computer advance be taken?|Five times|5 times~five times||doe_002:2|
+N29|advances|replaced||What is the largest advance payable to the family of a government servant who dies in service?|Rs 25,000|25000||doe_001:2|
+N30|funds|replaced||Up to what amount can a department waive recovery of an overpayment made to an employee?|Rs 2,00,000 for each individual, with the concurrence of the Financial Adviser|200000||doe_065:1|
+P01|claims|part_changed||How long does a retired employee have to submit the travel claim for the retirement journey?|180 days after the journey is completed|180 days|60 days~one year|doe_188:1|
+P02|claims|part_changed||How long does an employee have to submit a travel claim for a tour?|60 days after the journey is completed|60 days|180 days~one year|doe_188:1,doe_191:1|
+P03|cars|part_changed||What is the highest net dealer price for a petrol staff car?|Rs 10,00,000|1000000|600000~475000|doe_150:1|
+P04|cars|part_changed||What is the highest net dealer price for an electric staff car?|Rs 20,00,000|2000000|600000~475000|doe_150:1|
+P05|cars|part_changed||At what level is the decision to buy a new staff car taken?|The Administrative Secretary, in consultation with the Financial Advisor|administrative secretary||doe_153:3|
+P06|cars|part_changed||What is the lowest rank of officer who can control a staff car?|Under Secretary|under secretary||doe_153:4|
+P07|cars|part_changed||An officer who has a staff car takes additional charge of another post. Can a second car be given?|No|^no|^yes|doe_151:1|
+P08|cars|part_changed||Is Department of Expenditure approval needed to buy a staff car for a Mission abroad within the sanctioned strength and price ceiling?|No|^no~not required~not needed||doe_153:3|
+P09|cars|part_changed||What kind of vehicle should ordinarily be bought when an old petrol staff car is replaced?|An electric vehicle|electric||doe_150:1|
+P10|transport|part_changed||An employee in Pay Level 2 draws Rs 24,200 and works in a city listed in the annexure. What is the monthly transport allowance?|Rs 3,600 plus dearness allowance|3600|1350|doe_167:1,doe_163:8,doe_164:6|
+P11|transport|part_changed||An employee in Pay Level 1 draws Rs 25,000 and works at a place not listed in the annexure. What is the monthly transport allowance?|Rs 1,800 plus dearness allowance|1800|900|doe_167:1,doe_163:8,doe_164:6|
+P12|transport|part_changed||An employee in Pay Level 1 draws Rs 18,000 and works at a place not listed in the annexure. What is the monthly transport allowance?|Rs 900 plus dearness allowance|900|1800|doe_168:1,doe_163:8,doe_164:6|
+P13|transport|part_changed||What is the monthly transport allowance for Pay Level 10 in a city listed in the annexure?|Rs 7,200 plus dearness allowance|7200|3200|doe_168:1,doe_163:8,doe_164:6|
+P14|transport|part_changed||Is transport allowance paid for a calendar month fully covered by suspension?|No|^no|^yes|doe_168:2,doe_163:9|
+P15|transport|part_changed||A Level 14 officer entitled to an official car chooses transport allowance instead. What is the monthly rate?|Rs 15,750 plus dearness allowance|15750|7000|doe_168:1,doe_163:8,doe_164:6|
+P16|disability|part_changed||Does an employee with speech and language disability get transport allowance at double the normal rate?|Yes|^yes|^no|doe_163:1|
+P17|disability|part_changed||Is the recommendation of the head of a government hospital department still needed for double transport allowance?|No, the certificate of disability is enough|^no|^yes|doe_163:7,doe_164:5|
+P18|disability|part_changed||Is mental illness on the list of disabilities for double transport allowance?|Yes|^yes|^no|doe_163:1|
+P19|tour|part_changed||A retiring employee settles 10 km from the last station of duty and changes residence. What composite transfer grant is paid?|The full grant, 80% of the last month's basic pay|80%|one third~1/3|doe_187:1|
+P20|tour|part_changed||What composite transfer grant is paid on retirement for settling in the Andaman and Nicobar islands?|100% of the last month's basic pay|100%|80%|doe_187:1|
+P21|claims|part_changed||An officer who is their own controlling officer sends a travel claim. Which date counts as the date of submission?|The date the claim is presented at the Treasury or Cash Section|treasury~cash section|head of office|doe_191:1|
+P22|claims|part_changed||An officer and the family travelled separately on transfer. Is the claim time limit counted separately for each journey?|Yes|^yes|^no|doe_191:1|
+P23|claims|part_changed||Who must investigate a travel claim that has been in abeyance for more than one year?|The Head of the Department concerned|head of the department~head of department||doe_191:1|
+P24|foreign|part_changed||How many days of ex India leave can be granted when the official visit abroad is shorter than eight days?|Up to four days|4 days~four|50%|doe_089:1|
+P25|tour|part_changed||Does an official in Pay Level 10 need to produce taxi receipts for travel within the city on tour?|No, self certification is enough|^no|^yes|doe_189:1|
+G01|dearness|staff_group||What is the dearness allowance rate today for an employee still on 5th Pay Commission scales?|497% of basic pay|497%|63%~269%~483%~474%~466%|doe_029:1|
+G02|dearness|staff_group||What is the dearness allowance rate today for an employee still on 6th Pay Commission scales?|269% of basic pay|269%|63%~497%~262%~257%~252%|doe_030:1|
+G03|dearness|staff_group|2026-03-01|What was the dearness allowance rate for an employee on 5th Pay Commission scales on 1 March 2026?|483% of basic pay|483%|497%~474%~60%~262%|doe_034:1|
+G04|dearness|staff_group|2026-03-01|What was the dearness allowance rate for an employee on 6th Pay Commission scales on 1 March 2026?|262% of basic pay|262%|269%~257%~60%~483%|doe_033:1|
+G05|dearness|staff_group|2026-03-01|What was the dearness allowance rate for an employee on 7th Pay Commission scales on 1 March 2026?|60% of basic pay|60%|63%~58%~262%~483%|doe_032:1|
+G06|dearness|staff_group|2025-08-01|What was the dearness allowance rate for an employee on 5th Pay Commission scales on 1 August 2025?|474% of basic pay|474%|497%~483%~466%~58%|doe_037:1|
+G07|dearness|staff_group|2025-08-01|What was the dearness allowance rate for an employee on 6th Pay Commission scales on 1 August 2025?|257% of basic pay|257%|269%~262%~252%~58%|doe_036:1|
+G08|dearness|staff_group|2025-08-01|What was the dearness allowance rate for an employee on 7th Pay Commission scales on 1 August 2025?|58% of basic pay|58%|63%~60%~55%|doe_035:1|
+G09|dearness|staff_group|2025-02-01|What was the dearness allowance rate for an employee on 5th Pay Commission scales on 1 February 2025?|466% of basic pay|466%|474%~455%~55%~252%|doe_040:1|
+G10|dearness|staff_group|2025-02-01|What was the dearness allowance rate for an employee on 6th Pay Commission scales on 1 February 2025?|252% of basic pay|252%|257%~246%~55%~466%|doe_039:1|
+G11|dearness|staff_group|2025-02-01|What was the dearness allowance rate for an employee on 7th Pay Commission scales on 1 February 2025?|55% of basic pay|55%|58%~53%~252%~466%|doe_038:1|
+G12|tour|staff_group||Can an official in Pay Level 6 claim travel within the city on tour without vouchers?|Yes, on self certification|^yes|^no|doe_189:1|
+G13|boarding|staff_group||Who must countersign the self declaration about a lost boarding pass for an official in Pay Level 7?|The Controlling Officer|controlling officer||doe_190:1|
+G14|transport|staff_group||What is the monthly transport allowance for Pay Level 5 at a place not listed in the annexure?|Rs 1,800 plus dearness allowance|1800|3600~800 plus|doe_168:1,doe_163:8,doe_164:6|
+G15|laptops|staff_group||Do the laptop instructions apply to officers of State Governments?|No|^no|^yes|doe_211:3|
+G16|laptops|staff_group||Can a member of a Minister's personal staff who is not a government servant get a laptop under these instructions?|No|^no|^yes|doe_211:3|
+G17|gratuity|staff_group||What dearness allowance percentage is used for the gratuity of an employee who retired on 31 March 2020?|21% of basic pay|21%|17%~24%~28%|doe_131:2|
+G18|gratuity|staff_group||What dearness allowance percentage is used for the gratuity of an employee who retired on 31 August 2020?|24% of basic pay|24%|17%~21%~28%|doe_131:2|
+G19|gratuity|staff_group||What dearness allowance percentage is used for the gratuity of an employee who retired on 31 March 2021?|28% of basic pay|28%|17%~21%~24%|doe_131:2|
+G20|rent|staff_group||Do the house rent allowance rules apply to casual labour paid out of contingencies?|No|^no|^yes|doe_109:4|
+C01|foreign|clarified||Does a Joint Secretary going abroad for a training programme need approval of the Screening Committee of Secretaries?|No|^no|^yes|doe_090:1|
+C02|foreign|clarified||Is the number of foreign visits of an officer counted by calendar year or financial year?|Calendar year|calendar||doe_090:1|
+C03|foreign|clarified||Is the Cabinet Secretary's approval still needed to condone a late foreign visit proposal?|No, that provision has been done away with|^no|^yes|doe_090:1|
+C04|foreign|clarified||How long before departure must a foreign visit proposal reach the Department of Expenditure?|15 days before, and not later than 5 days before|15 days&5 days||doe_087:1,doe_088:1|
+C05|laptops|clarified|2019-01-01|On 1 January 2019, did the Rs 80,000 ceiling for an official laptop include taxes?|No, it was exclusive of taxes|^no~exclusive|^yes|doe_213:1|
+C06|advances|clarified||Can an employee buy an iPad with the computer advance?|Yes|^yes|^no|doe_000:1|
+C07|advances|clarified||Can an employee buy a laptop with the computer advance?|Yes|^yes|^no|doe_003:1|
+C08|sixth|clarified|2009-03-01|On 1 March 2009, what was the rate per kg per km for moving personal effects by road for grade pay Rs 7,600 and above?|Rs 0.003 per kg per km|0.003|0.30|doe_202:1|
+C09|sixth|clarified|2009-08-01|On 1 August 2009, which class of Shatabdi train could an officer with grade pay Rs 7,600 use on tour?|Executive Class|executive||doe_200:1|
+C10|sixth|clarified|2008-11-01|On 1 November 2008, were taxi charges from home to the railway station payable in addition to travel charges within the city?|Yes|^yes|^no|doe_193:1|
+C11|sixth|clarified|2009-02-01|On 1 February 2009, could an employee on tour still choose the old rates of daily allowance?|Yes, as a complete package for that tour|^yes|^no|doe_203:1|
+C12|tour|clarified||Is 25% of daily allowance still paid when boarding and lodging on tour are free?|No, that system is discontinued|^no|^yes|doe_192:1|
+C13|transport|clarified||Was transport allowance payable to an employee who worked from home for a whole calendar month in the 2020 lockdown?|No|^no|^yes|doe_166:1|
+C14|tour|clarified||An employee is transferred out of the North Eastern Region and the family stays behind. Are vouchers needed to claim one third of the personal effects entitlement?|No|^no|^yes|doe_185:1|
+C15|tickets|clarified|2019-06-01|On 1 June 2019, was relaxation needed to fly another airline when the Government did not pay for the ticket?|No|^no|^yes|doe_008:1|
+X01|none|not_in_papers||How many days of child care leave can a woman employee take in her career?|Not in these papers||||
+X02|none|not_in_papers||What is the monthly children education allowance for one child?|Not in these papers||||
+X03|none|not_in_papers||What is the maximum gratuity payable on retirement?|Not in these papers||||
+X04|none|not_in_papers||How many days of maternity leave is a government employee entitled to?|Not in these papers||||
+X05|none|not_in_papers||What is the yearly dress allowance for a staff car driver?|Not in these papers||||
+X06|none|not_in_papers||What is the interest rate on house building advance?|Not in these papers||||
+X07|none|not_in_papers||How many years of service are needed for voluntary retirement?|Not in these papers||||
+X08|none|not_in_papers||What is the night duty allowance rate for a Level 4 employee?|Not in these papers||||
+X09|none|not_in_papers||How many days of casual leave does an employee get in a year?|Not in these papers||||
+X10|none|not_in_papers||What is the minimum pension payable to a retired Central Government employee?|Not in these papers||||
+X11|none|not_in_papers||What is the age of retirement for Central Government employees?|Not in these papers||||
+X12|none|not_in_papers||What monthly amount does a CGHS card holder in Pay Level 7 contribute?|Not in these papers||||
+X13|none|not_in_papers||How much hostel subsidy is paid for each child?|Not in these papers||||
+X14|none|not_in_papers||What is the probation period for a directly recruited Section Officer?|Not in these papers||||
+X15|none|not_in_papers||What is the monthly risk allowance for a sanitation worker?|Not in these papers||||
+M01|tour|chain_incomplete||What is the hotel limit per day on tour for an officer in Pay Level 9?|The travel order of 13 July 2017 sets this and is not in these papers||||2017-07-13
+M02|tour|chain_incomplete||What is the daily food bill limit on tour for an employee in Pay Level 6?|The travel order of 13 July 2017 sets this and is not in these papers||||2017-07-13
+M03|tour|chain_incomplete||Which class of train can an employee in Pay Level 6 use on tour today?|The travel order of 13 July 2017 sets this and is not in these papers||||2017-07-13
+M04|tour|chain_incomplete||Which class of air travel is allowed on tour for an officer in Pay Level 14?|The travel order of 13 July 2017 sets this and is not in these papers||||2017-07-13
+M05|phones|chain_incomplete||What is the monthly telephone reimbursement limit for a Deputy Secretary today?|The telephone order of 26 March 2018 sets this and is not in these papers||1500||2018-03-26
+M06|phones|chain_incomplete||How much telephone reimbursement does a Parliament Assistant get?|The telephone order of 26 March 2018 sets this and is not in these papers||||2018-03-26
+M07|laptops|chain_incomplete|2021-01-01|On 1 January 2021, what was the price ceiling for an official laptop?|The laptop order of 27 March 2020 sets this and is not in these papers||80000~100000||2020-03-27
+M08|laptops|chain_incomplete|2021-01-01|On 1 January 2021, after how many years could an officer keep the laptop?|The laptop order of 27 March 2020 sets this and is not in these papers||5 years~4 years||2020-03-27
+M09|foreign|chain_incomplete||How many members can an official delegation abroad have without approval of the Screening Committee?|The foreign visit order of 5 January 2016 sets this and is not in these papers||||2016-01-05
+M10|foreign|chain_incomplete||How many foreign visits a year is a Secretary allowed?|The foreign visit order of 5 January 2016 sets this and is not in these papers||||2016-01-05
+M11|transport|chain_incomplete|2010-06-01|On 1 June 2010, what was the monthly transport allowance for grade pay Rs 5,400 in an A1 class city?|The transport order of 29 August 2008 sets this and is not in these papers||||2008-08-29
+M12|laptops|chain_incomplete|2015-01-01|On 1 January 2015, what was the price ceiling for an official laptop?|The laptop order of 19 September 2014 sets this and is not in these papers||70000~80000||2014-09-19
+M13|pension|chain_incomplete||Which pension funds and investment patterns can an autonomous body employee choose under the National Pension System notification of 31 January 2019?|The notification of 31 January 2019 lists these and is not in these papers||||2019-01-31
+M14|funds|chain_incomplete||What are the full list of situations in which recovery of excess pay is not allowed?|The Personnel and Training order of 2 March 2016 sets this and is not in these papers||||2016-03-02
+M15|tour|chain_incomplete||How many kilograms of personal effects can an employee in Pay Level 6 move on transfer?|The travel order of 13 July 2017 sets this and is not in these papers||6000~3000||2017-07-13

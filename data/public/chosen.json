@@ -1,0 +1,2036 @@
+{
+ "names": {
+  "pub_001": "0519066b89ed0bf2974792ccbea703d8c1e2a851.pdf",
+  "pub_002": "04fbc940ab77d9025ccd3b061548e5723b2112bc.pdf",
+  "pub_003": "04dc0db4eefee1ab8f9d77c40047cce2d0a5f087.pdf",
+  "pub_004": "04e2b6db5fd32c43649acdf45cb23e2b2ebe2bb0.pdf",
+  "pub_005": "039caf63aeb6da222d15063252e65f0feb2e2b91.pdf",
+  "pub_006": "0379df63b26382ced5647b1461294aeab1e3b44b.pdf",
+  "pub_007": "03d44d98d4935ae7f685853677e7a1084c223c4a.pdf",
+  "pub_008": "0454efb78bc1e03ae39f9552cb4c165495b11e4b.pdf",
+  "pub_009": "02d59c632786097daf539c0e1c249dece29d678c.pdf",
+  "pub_010": "03712a39c4aac9d622685456983c12257318df02.pdf",
+  "pub_011": "010b32101467eec8ee7547ff0b4273c6570d1a3e.pdf",
+  "pub_012": "050f61c6536665c70733bde32b9faf15dbe5b92b.pdf",
+  "pub_013": "03531d8790adc2cf7d0d656abefc3e334918687c.pdf",
+  "pub_014": "018c1bacd62f681697487fa8f033c0f332e849a0.pdf",
+  "pub_015": "04ef5ceb6b8b0bb055c715259533d21a82475fc4.pdf",
+  "pub_016": "04fbac4cb4c0de17f371d1ef6de15d535c9c875f.pdf",
+  "pub_017": "04c58e22d7f3e0b2ccd662848c1b1dd76d2cae4f.pdf",
+  "pub_018": "0004b995666f8846b92ffc3d741a930bba0638e3.pdf",
+  "pub_019": "04d14102144bfa97bf1f2e41bda7986bd3f712c1.pdf",
+  "pub_020": "0330f7d99a9decfb3453a864ae658b4e8185a992.pdf",
+  "pub_021": "01ada48daaf576de7e173f212b032ab06b742e24.pdf",
+  "pub_022": "02930e06acb93ef2bb4e11c0e1f4677ee25e1aa9.pdf",
+  "pub_023": "0487dcb861f03c1c838213788c0ab0b7e2cb0715.pdf",
+  "pub_024": "051d54d0f3b1788c764783d1bfc6b9f3cc830ce8.pdf",
+  "pub_025": "02ea7667e98ee1f63c04b3e0ebbd765a4b14d3d6.pdf",
+  "pub_026": "059a0273c9cc2aaf4d9e1d9aad6eebcfa6625c45.pdf",
+  "pub_027": "04db4a5c08c5cac1e5d49dcaa872e2f24b31ff29.pdf",
+  "pub_028": "035b9550b3330f2c24630a5f8efa2cd8c252c261.pdf",
+  "pub_029": "05b1e568abe5fffd0959b936848d24d0f52e9b8a.pdf",
+  "pub_030": "02a5b57a4c7a9cab3f280da70bf789ac74dfdc23.pdf",
+  "pub_031": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48.pdf",
+  "pub_032": "03181f25690efd8f9d1f241a4cb9837db4ab9e20.pdf",
+  "pub_033": "03500be8791067ef26bfcd24c65d3cee9c9eb741.pdf",
+  "pub_034": "046b484106fa2683e015153dfd8d791b87b3c564.pdf",
+  "pub_035": "0599c55a8d08459b832c7729c25e60d3fcf0fe34.pdf",
+  "pub_036": "015834912780c3a83a8c27aa66c52252994a8b16.pdf",
+  "pub_037": "011d63ccb0a9d4bf4acb930130cab628f8257a80.pdf",
+  "pub_038": "04b7109c3df828764a27acd68e32f0b0928d704d.pdf"
+ },
+ "questions": [
+  {
+   "id": "0519066b89ed0bf2974792ccbea703d8c1e2a851_0",
+   "chain": "pub_001",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How much is the Chef's Selection Lunch Buffet in a Meeting Package at Martin's Château du Lac?",
+   "answer": "€120",
+   "pages": [
+    "pub_001:4"
+   ]
+  },
+  {
+   "id": "0519066b89ed0bf2974792ccbea703d8c1e2a851_1",
+   "chain": "pub_001",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What type of cheese is included in the VIP menu at Martin's Château du Lac?",
+   "answer": "‘Pascal Fauville’ cheese selection",
+   "pages": [
+    "pub_001:8"
+   ]
+  },
+  {
+   "id": "0519066b89ed0bf2974792ccbea703d8c1e2a851_2",
+   "chain": "pub_001",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How much is the 3-course menu in the VIP menu at Martin's Château du Lac?",
+   "answer": "€ 87,00",
+   "pages": [
+    "pub_001:8"
+   ]
+  },
+  {
+   "id": "0519066b89ed0bf2974792ccbea703d8c1e2a851_3",
+   "chain": "pub_001",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How much is a glass of Cava at Martin's Château du Lac?",
+   "answer": "€ 8.00",
+   "pages": [
+    "pub_001:6"
+   ]
+  },
+  {
+   "id": "04fbc940ab77d9025ccd3b061548e5723b2112bc_0",
+   "chain": "pub_002",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the three dimensions that characterize burnout according to the presentation slide dated April 1, 2022?",
+   "answer": "exhaustion,cynicism / depersonalization, and inefficiency.",
+   "pages": [
+    "pub_002:5"
+   ]
+  },
+  {
+   "id": "04fbc940ab77d9025ccd3b061548e5723b2112bc_1",
+   "chain": "pub_002",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are some signs or symptoms of vicarious trauma listed in the presentation on \"Signs/symptoms of Vicarious Trauma\" dated April 1, 2022?",
+   "answer": "Minimizing,Guilt,Physical ailments,Chronic exhaustion,Fear,Sleeplessness,Anger and cynicism,Inability to listen and/or avoidance,Inability to embrace complexity,Hopelessness",
+   "pages": [
+    "pub_002:8"
+   ]
+  },
+  {
+   "id": "04fbc940ab77d9025ccd3b061548e5723b2112bc_2",
+   "chain": "pub_002",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the 5 top causes of stress mentioned in the document on \"Resiliency and Stress\"?",
+   "answer": "Money,Work,Family,Health,News.",
+   "pages": [
+    "pub_002:9"
+   ]
+  },
+  {
+   "id": "04fbc940ab77d9025ccd3b061548e5723b2112bc_3",
+   "chain": "pub_002",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the Signs of a Healthy Work Environment according to the State of Idaho Judicial Branch presentation on Stress, Anxiety, and Our Workplace?",
+   "answer": "Flexibility,Compassion,Positive values,A no-gossip policy,Low turnover rates,Team collaboration,Open communication,Goal-oriented projects,Growth encouragement.",
+   "pages": [
+    "pub_002:11"
+   ]
+  },
+  {
+   "id": "04dc0db4eefee1ab8f9d77c40047cce2d0a5f087_0",
+   "chain": "pub_003",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "By region, which region has the highest rate of rural poverty according to the IFAD Rural Development Report 2016?",
+   "answer": "WCA",
+   "pages": [
+    "pub_003:5"
+   ]
+  },
+  {
+   "id": "04dc0db4eefee1ab8f9d77c40047cce2d0a5f087_1",
+   "chain": "pub_003",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What was the range of per capita agricultural food output during the period of 1996-2000 according to the chart on structural transformation in the economy?",
+   "answer": "$160 - $200.",
+   "pages": [
+    "pub_003:6"
+   ]
+  },
+  {
+   "id": "04dc0db4eefee1ab8f9d77c40047cce2d0a5f087_2",
+   "chain": "pub_003",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In which region, as shown in the structural transformation and rural transformation data, do rural households have the highest share of non-agricultural income?",
+   "answer": "Asia",
+   "pages": [
+    "pub_003:6"
+   ]
+  },
+  {
+   "id": "04dc0db4eefee1ab8f9d77c40047cce2d0a5f087_3",
+   "chain": "pub_003",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "Which country showed the best performance in agricultural value added change according to the chart on rural poverty and agricultural value added per worker in Asia and the Pacific?",
+   "answer": "China",
+   "pages": [
+    "pub_003:9"
+   ]
+  },
+  {
+   "id": "04dc0db4eefee1ab8f9d77c40047cce2d0a5f087_4",
+   "chain": "pub_003",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "Which countries did not show significant reductions in rural poverty according to the IFAD Rural Development Report 2016?",
+   "answer": "India, Philippines, Pakistan",
+   "pages": [
+    "pub_003:9"
+   ]
+  },
+  {
+   "id": "04e2b6db5fd32c43649acdf45cb23e2b2ebe2bb0_0",
+   "chain": "pub_004",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the four contents mentioned in OVER-RIDING RELATIONSHIPS according to the diagram?",
+   "answer": "Access Equity,Security Assurance,Critical Relationships,Investment Productivity Sustainability.",
+   "pages": [
+    "pub_004:3"
+   ]
+  },
+  {
+   "id": "04e2b6db5fd32c43649acdf45cb23e2b2ebe2bb0_1",
+   "chain": "pub_004",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is referred to as Public Land in the document discussing access to land issues?",
+   "answer": "All land not deeded has been treated as public land.",
+   "pages": [
+    "pub_004:5"
+   ]
+  },
+  {
+   "id": "04e2b6db5fd32c43649acdf45cb23e2b2ebe2bb0_2",
+   "chain": "pub_004",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What has \"Public Land\" provided for the nation since the 1930s according to the issues of access to land discussed in the presentation?",
+   "answer": "“Public Land” since the 1930’s has provided the means for the state to alienate customary land for concessions and allocation in fee simple to individuals and groups.",
+   "pages": [
+    "pub_004:5"
+   ]
+  },
+  {
+   "id": "039caf63aeb6da222d15063252e65f0feb2e2b91_0",
+   "chain": "pub_005",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the title of the project discussed in the Interreg Greece-Italy CIRCLE-IN document?",
+   "answer": "The title of the project is \"CIRCLE-IN: Promoting Circular Economy Investments and Policies in the cross-border area of Greece-Italy\".",
+   "pages": [
+    "pub_005:1"
+   ]
+  },
+  {
+   "id": "039caf63aeb6da222d15063252e65f0feb2e2b91_1",
+   "chain": "pub_005",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Who is the presenter mentioned in the CIRCLE-IN project document?",
+   "answer": "Giuseppina Passiante.",
+   "pages": [
+    "pub_005:1"
+   ]
+  },
+  {
+   "id": "039caf63aeb6da222d15063252e65f0feb2e2b91_2",
+   "chain": "pub_005",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the date of the presentation in the context of the CIRCLE-IN project promoting circular economy investments in the cross-border area of Greece-Italy?",
+   "answer": " October 19, 2022.",
+   "pages": [
+    "pub_005:1"
+   ]
+  },
+  {
+   "id": "039caf63aeb6da222d15063252e65f0feb2e2b91_3",
+   "chain": "pub_005",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many participants were there in the event mentioned in the CIRCLE-IN project co-funded by the European Union and the European Regional Development Fund?",
+   "answer": "There were more than 50 participants.",
+   "pages": [
+    "pub_005:9"
+   ]
+  },
+  {
+   "id": "0379df63b26382ced5647b1461294aeab1e3b44b_0",
+   "chain": "pub_006",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What time is Vespers of St. George on Sunday 04/30?",
+   "answer": "Sunday, April 30th, from 5:00 PM to 6:30 PM",
+   "pages": [
+    "pub_006:2"
+   ]
+  },
+  {
+   "id": "0379df63b26382ced5647b1461294aeab1e3b44b_1",
+   "chain": "pub_006",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What time does Tuesday's Liturgies begin according to the Weekly Liturgies schedule?",
+   "answer": "6:00 AM",
+   "pages": [
+    "pub_006:3"
+   ]
+  },
+  {
+   "id": "0379df63b26382ced5647b1461294aeab1e3b44b_2",
+   "chain": "pub_006",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Where are you not allowed to take pictures during the service, especially during the feasts of the church, at St. Paul Coptic Orthodox Church in Suwanee, GA?",
+   "answer": "In the 2nd floor and or by the bathrooms.",
+   "pages": [
+    "pub_006:9"
+   ]
+  },
+  {
+   "id": "0379df63b26382ced5647b1461294aeab1e3b44b_3",
+   "chain": "pub_006",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the way to donate to St. Paul Coptic Orthodox Church as mentioned in the donation reminder for tithes and donations?",
+   "answer": "In the donation boxes throughout church - write check St. Paul Coptic Orthodox Church OR Via Zelle: stpaul.coptic.suwanee@gmail.com.",
+   "pages": [
+    "pub_006:13"
+   ]
+  },
+  {
+   "id": "03d44d98d4935ae7f685853677e7a1084c223c4a_0",
+   "chain": "pub_007",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many years of experience does UNILEVER have developing non-animal safety science according to their position on animal testing?",
+   "answer": "40",
+   "pages": [
+    "pub_007:3"
+   ]
+  },
+  {
+   "id": "03d44d98d4935ae7f685853677e7a1084c223c4a_1",
+   "chain": "pub_007",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of UK consumers, according to the consumer perspective on animal testing data, are more likely to buy products that are not tested on animals?",
+   "answer": "81%",
+   "pages": [
+    "pub_007:4"
+   ]
+  },
+  {
+   "id": "03d44d98d4935ae7f685853677e7a1084c223c4a_2",
+   "chain": "pub_007",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the number one preferred attribute for personal care brands according to consumers in the Consumer Perspective on Animal Testing document?",
+   "answer": "cruelty-free",
+   "pages": [
+    "pub_007:4"
+   ]
+  },
+  {
+   "id": "03d44d98d4935ae7f685853677e7a1084c223c4a_3",
+   "chain": "pub_007",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the parts of UNILEVER's APPROACH to Science-based Safety, Claims & Advocacy?",
+   "answer": "innovation, partnerships, brands, advocacy.",
+   "pages": [
+    "pub_007:7"
+   ]
+  },
+  {
+   "id": "0454efb78bc1e03ae39f9552cb4c165495b11e4b_0",
+   "chain": "pub_008",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How is OPDIVO progressing in Korea for melanoma adjuvant therapy according to the Development status of OPDIVO (1) as of May 6, 2021?",
+   "answer": "Approved",
+   "pages": [
+    "pub_008:4"
+   ]
+  },
+  {
+   "id": "0454efb78bc1e03ae39f9552cb4c165495b11e4b_1",
+   "chain": "pub_008",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What cancer type does ONO-7807 Anti-TIM-3 antibody correspond to in the clinical trials for combination therapy with OPDIVO and other Immuno-Oncology compounds?",
+   "answer": "Solid tumor",
+   "pages": [
+    "pub_008:7"
+   ]
+  },
+  {
+   "id": "0454efb78bc1e03ae39f9552cb4c165495b11e4b_2",
+   "chain": "pub_008",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the pharmacological actions of VELEXBRU (Tirabrutinib) as detailed in the ONO PHARMACEUTICAL CO., LTD. Development Pipeline Progress Status document?",
+   "answer": "BTK inhibitor",
+   "pages": [
+    "pub_008:8"
+   ]
+  },
+  {
+   "id": "0454efb78bc1e03ae39f9552cb4c165495b11e4b_3",
+   "chain": "pub_008",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the development area of ONO-7475 according to the ONO PHARMACEUTICAL CO., LTD. Development Pipeline Progress Status document?",
+   "answer": "US",
+   "pages": [
+    "pub_008:11"
+   ]
+  },
+  {
+   "id": "02d59c632786097daf539c0e1c249dece29d678c_0",
+   "chain": "pub_009",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the biomes in the study area according to the Hyperspectral remote sensing and analysis of intertidal zones by Benjamin D. Hennig at the GI Forum Salzburg?",
+   "answer": "1.Abrasion platform of the northern intertidal.\n2.Red algae area (Mastocarpus).\n3.Musselbed with brown algae (Mytilus and Fucus).\n4.Green algae zone (Enteromorpha).",
+   "pages": [
+    "pub_009:5"
+   ]
+  },
+  {
+   "id": "02d59c632786097daf539c0e1c249dece29d678c_1",
+   "chain": "pub_009",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What techniques were used for data collection in the working scheme?",
+   "answer": "1.Hyperspectral Aircraft Survey with ROSIS.\n.2.GPS-supported Groundtruthin.",
+   "pages": [
+    "pub_009:6"
+   ]
+  },
+  {
+   "id": "02d59c632786097daf539c0e1c249dece29d678c_2",
+   "chain": "pub_009",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is included in the pre-processing phase of the hyperspectral image analysis as detailed in the working scheme by the University of Cologne Department of Geography?",
+   "answer": "Radiometric and Geometric Correction.",
+   "pages": [
+    "pub_009:6"
+   ]
+  },
+  {
+   "id": "02d59c632786097daf539c0e1c249dece29d678c_3",
+   "chain": "pub_009",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the final step in hyperspectral image analysis according to the presentation?",
+   "answer": "Final Classification:Spectral Angle Mapper.",
+   "pages": [
+    "pub_009:6"
+   ]
+  },
+  {
+   "id": "03712a39c4aac9d622685456983c12257318df02_0",
+   "chain": "pub_010",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "Which treatment modality, TAVR versus standard therapy, is associated with lower all-cause mortality in patients with inoperable severe aortic stenosis according to the New England Journal of Medicine's original article?",
+   "answer": "All-cause mortality was lower in the TAVR group than in the standard therapy group.",
+   "pages": [
+    "pub_010:3"
+   ]
+  },
+  {
+   "id": "03712a39c4aac9d622685456983c12257318df02_1",
+   "chain": "pub_010",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the pacemaker implantation rate for transcatheter aortic valve replacement with a Self-Expanding valve in low-risk patients according to the NEJM March 2019 study titled \"Transcatheter Aortic-Valve Replacement with a Self-Expanding Valve in Low-Risk Patients\"?",
+   "answer": "17%",
+   "pages": [
+    "pub_010:6"
+   ]
+  },
+  {
+   "id": "03712a39c4aac9d622685456983c12257318df02_2",
+   "chain": "pub_010",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the cumulative five-year morbidity rate after TAVI in patients with low-risk aortic stenosis according to the EJCTS 2022 meta-analysis?",
+   "answer": "30.7%",
+   "pages": [
+    "pub_010:13"
+   ]
+  },
+  {
+   "id": "03712a39c4aac9d622685456983c12257318df02_3",
+   "chain": "pub_010",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the rate of implantation using conventional surgical pacemakers in low-risk patients according to the NEW ENGLAND JOURNAL of MEDICINE's EVOLUT LOW RISK TRIAL, as reported in March 2019?",
+   "answer": "6%",
+   "pages": [
+    "pub_010:6"
+   ]
+  },
+  {
+   "id": "010b32101467eec8ee7547ff0b4273c6570d1a3e_0",
+   "chain": "pub_011",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the average number of garbage bags collected per day according to the Flatiron/23rd Street Partnership 2007 Annual Report?",
+   "answer": "425",
+   "pages": [
+    "pub_011:2"
+   ]
+  },
+  {
+   "id": "010b32101467eec8ee7547ff0b4273c6570d1a3e_1",
+   "chain": "pub_011",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the number of website hits mentioned in the Flatiron/23rd Street Partnership 2007 Annual Report?",
+   "answer": "22000",
+   "pages": [
+    "pub_011:2"
+   ]
+  },
+  {
+   "id": "010b32101467eec8ee7547ff0b4273c6570d1a3e_2",
+   "chain": "pub_011",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How much paint is used to maintain street furniture according to the Clean Streets Program in the Flatiron/23rd Street Partnership 2007 Annual Report?",
+   "answer": "43 GAL",
+   "pages": [
+    "pub_011:3"
+   ]
+  },
+  {
+   "id": "010b32101467eec8ee7547ff0b4273c6570d1a3e_3",
+   "chain": "pub_011",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the number of monthly newsletter subscribers mentioned in the Flatiron/23rd Street Partnership 2007 Annual Report for \"The Intersection\"?",
+   "answer": "11200",
+   "pages": [
+    "pub_011:5"
+   ]
+  },
+  {
+   "id": "050f61c6536665c70733bde32b9faf15dbe5b92b_0",
+   "chain": "pub_012",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In the data of Ti/ZnAlMg Coating on Sheet Metal Overview and Measurement from the Bruker presentation, what is the \"width\" in the Mapping parameter?",
+   "answer": "1640 pixel",
+   "pages": [
+    "pub_012:10"
+   ]
+  },
+  {
+   "id": "050f61c6536665c70733bde32b9faf15dbe5b92b_1",
+   "chain": "pub_012",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In the data of Ti/ZnAlMg Coating on Sheet Metal Overview and Measurement, how many seconds is the \"Overall time\" in the Acquisition parameter?",
+   "answer": "17705",
+   "pages": [
+    "pub_012:10"
+   ]
+  },
+  {
+   "id": "050f61c6536665c70733bde32b9faf15dbe5b92b_2",
+   "chain": "pub_012",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In the Spatially Resolved Layer Thickness Analysis of Cu-Al Coating on Glass, what is the central thickness of the Cu-Al coating?",
+   "answer": "~ 380 nm",
+   "pages": [
+    "pub_012:16"
+   ]
+  },
+  {
+   "id": "050f61c6536665c70733bde32b9faf15dbe5b92b_3",
+   "chain": "pub_012",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In the Cu-Al Coating on Glass Layer Thickness Analysis from the Spatially Resolved Layer Thickness Analysis of Thin Alloy Coatings with Micro-XRF Bruker Nano Analytics Webinar, what is the value of HV/kV?",
+   "answer": "50",
+   "pages": [
+    "pub_012:16"
+   ]
+  },
+  {
+   "id": "03531d8790adc2cf7d0d656abefc3e334918687c_0",
+   "chain": "pub_013",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the development situation of woodland management in Europe, particularly in the context of coppice management and its implications on slope stability and root reinforcement dynamics?",
+   "answer": "High stem densities,Rapid regrowth from stools,Permanence of root system in the soil.",
+   "pages": [
+    "pub_013:3"
+   ]
+  },
+  {
+   "id": "03531d8790adc2cf7d0d656abefc3e334918687c_1",
+   "chain": "pub_013",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How well did Oak's roots regenerate after coppicing in the context of root system characteristics in coppice stands?",
+   "answer": "vigorous sprouting behaviour; survivor of the stool decreases with increasing age; spouts are mainly in the upper part of the stool.",
+   "pages": [
+    "pub_013:12"
+   ]
+  },
+  {
+   "id": "03531d8790adc2cf7d0d656abefc3e334918687c_2",
+   "chain": "pub_013",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the effect of Beech on its root system after felling in the context of root system characteristics in coppice stands, according to the provided document?",
+   "answer": "Mainly regencratc a new rootsystem.",
+   "pages": [
+    "pub_013:12"
+   ]
+  },
+  {
+   "id": "018c1bacd62f681697487fa8f033c0f332e849a0_0",
+   "chain": "pub_014",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What detector is used in the KOTO experiment as mentioned in the Nenmatsru year-end quick report of a beam test for the Csl both-end readout system?",
+   "answer": "Csl PMT",
+   "pages": [
+    "pub_014:3"
+   ]
+  },
+  {
+   "id": "018c1bacd62f681697487fa8f033c0f332e849a0_1",
+   "chain": "pub_014",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What components are included in the Csl both-end readout system as described in the Nenmatsru year-end beam test report by Tomoo Mari?",
+   "answer": "MPPC, PMT",
+   "pages": [
+    "pub_014:4"
+   ]
+  },
+  {
+   "id": "018c1bacd62f681697487fa8f033c0f332e849a0_2",
+   "chain": "pub_014",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many MPPCs are shown in the detail of the Csl both-end readout system in the Nenmatsru year-end report by Tomoo Mari?",
+   "answer": "4",
+   "pages": [
+    "pub_014:5"
+   ]
+  },
+  {
+   "id": "018c1bacd62f681697487fa8f033c0f332e849a0_3",
+   "chain": "pub_014",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What type of reflector is used when there are no MPPCs in the setup involving CsI crystals?",
+   "answer": "KOTO-reflector",
+   "pages": [
+    "pub_014:8"
+   ]
+  },
+  {
+   "id": "04ef5ceb6b8b0bb055c715259533d21a82475fc4_0",
+   "chain": "pub_015",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the theme for Sunday in the context of celebrating Your Parish as outlined in the Partners in Mission presentation?",
+   "answer": "Celebrate your parish.",
+   "pages": [
+    "pub_015:5"
+   ]
+  },
+  {
+   "id": "04ef5ceb6b8b0bb055c715259533d21a82475fc4_1",
+   "chain": "pub_015",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many participants were the goal for the Pastries for Parents event in the Logistics of Prep for Catholic Education?",
+   "answer": "75",
+   "pages": [
+    "pub_015:9"
+   ]
+  },
+  {
+   "id": "04ef5ceb6b8b0bb055c715259533d21a82475fc4_2",
+   "chain": "pub_015",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the dates of the Tuesday Tour mentioned in the Logistics of Prep document by Partners in Mission?",
+   "answer": "2-3-22",
+   "pages": [
+    "pub_015:9"
+   ]
+  },
+  {
+   "id": "04ef5ceb6b8b0bb055c715259533d21a82475fc4_3",
+   "chain": "pub_015",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the theme for Thursday during Catholic Schools Week as outlined in the Partners in Mission Advancement and Leadership Services for Catholic Education document?",
+   "answer": "Celebrate Vocations",
+   "pages": [
+    "pub_015:6"
+   ]
+  },
+  {
+   "id": "04fbac4cb4c0de17f371d1ef6de15d535c9c875f_0",
+   "chain": "pub_016",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many real time GNSS stations are in the GNSS network according to the map and information provided in the GNSS - Network overview?",
+   "answer": "32",
+   "pages": [
+    "pub_016:6"
+   ]
+  },
+  {
+   "id": "04fbac4cb4c0de17f371d1ef6de15d535c9c875f_1",
+   "chain": "pub_016",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Which observatories are part of the Romanian Seismic Network as shown in the image?",
+   "answer": "Bucovina, Vrincioaia, Plostina, Dobrogea, Muntele Rosu, RosuDeva, Buzias, Timisoara",
+   "pages": [
+    "pub_016:14"
+   ]
+  },
+  {
+   "id": "04fbac4cb4c0de17f371d1ef6de15d535c9c875f_2",
+   "chain": "pub_016",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What level of seismic activity did Romania experience in 1940 according to the Seismic Activity in Romania presentation by Petrescu et al. (2021)?",
+   "answer": "Mw 7.7",
+   "pages": [
+    "pub_016:2"
+   ]
+  },
+  {
+   "id": "04fbac4cb4c0de17f371d1ef6de15d535c9c875f_3",
+   "chain": "pub_016",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In which year did the strongest seismic activity in Romania occur between 1940 and 1999, according to the Romanian Seismic Network report?",
+   "answer": "1940",
+   "pages": [
+    "pub_016:2"
+   ]
+  },
+  {
+   "id": "04c58e22d7f3e0b2ccd662848c1b1dd76d2cae4f_0",
+   "chain": "pub_017",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the classifications of Ecosystem services in the context of provisioning, regulating, and cultural services as shown in the image?",
+   "answer": "Provisioning services,Regulating services,Cultural services",
+   "pages": [
+    "pub_017:4"
+   ]
+  },
+  {
+   "id": "04c58e22d7f3e0b2ccd662848c1b1dd76d2cae4f_1",
+   "chain": "pub_017",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of national emissions is attributed to CO2 emissions from peat according to the presentation on carbon accounting and policy support?",
+   "answer": "4%",
+   "pages": [
+    "pub_017:5"
+   ]
+  },
+  {
+   "id": "04c58e22d7f3e0b2ccd662848c1b1dd76d2cae4f_2",
+   "chain": "pub_017",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What health impact category has the lowest physical impact per person per µg PM10 according to the valuation of air filtration presentation?",
+   "answer": "Cardiac hospital admission",
+   "pages": [
+    "pub_017:8"
+   ]
+  },
+  {
+   "id": "04c58e22d7f3e0b2ccd662848c1b1dd76d2cae4f_3",
+   "chain": "pub_017",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How is the number of people impacted by changes in Willingness to Pay (WTP) for increased life expectancy as it can be related to air filtration based on the BonnWorkshop51-Carbon accounting and air filtration document?",
+   "answer": "As WTP increases, the number of people willing to pay for increased life expectancy generally decreases, reflected by the downward slope of the curve. ",
+   "pages": [
+    "pub_017:11"
+   ]
+  },
+  {
+   "id": "0004b995666f8846b92ffc3d741a930bba0638e3_0",
+   "chain": "pub_018",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What content is included in the Planning for Ongoing Communication Tip Sheet within the School-Community Partnership Toolkit?",
+   "answer": "Planning for Equitable Meetings.",
+   "pages": [
+    "pub_018:4"
+   ]
+  },
+  {
+   "id": "0004b995666f8846b92ffc3d741a930bba0638e3_1",
+   "chain": "pub_018",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What needs to be Become Familiar in the Learning Objectives of the \"Designing and Planning an Effective Collaborative School and Community Partnership\" section?",
+   "answer": "Become familiar with a tool to support partnership development and revision.",
+   "pages": [
+    "pub_018:5"
+   ]
+  },
+  {
+   "id": "0004b995666f8846b92ffc3d741a930bba0638e3_2",
+   "chain": "pub_018",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the characteristics of a Cooperative among partners in the context of the SCHOOL-COMMUNITY PARTNERSHIP TOOLKIT?",
+   "answer": "Partners operating “side by side.” They may recognize each other’s value but mostly “stay out of each other’s business.”",
+   "pages": [
+    "pub_018:6"
+   ]
+  },
+  {
+   "id": "0004b995666f8846b92ffc3d741a930bba0638e3_3",
+   "chain": "pub_018",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What does the color yellow signify in the \"MAKING THE IMPLICIT EXPLICIT\" slide regarding assumptions about our partner?",
+   "answer": " I assume our partner will...",
+   "pages": [
+    "pub_018:8"
+   ]
+  },
+  {
+   "id": "04d14102144bfa97bf1f2e41bda7986bd3f712c1_0",
+   "chain": "pub_019",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of electronics manufacturers are currently experiencing rising material costs according to the \"Current Conditions for the Electronics Supply Chain\" in the IPC November 2022 report?",
+   "answer": "80% ",
+   "pages": [
+    "pub_019:3"
+   ]
+  },
+  {
+   "id": "04d14102144bfa97bf1f2e41bda7986bd3f712c1_1",
+   "chain": "pub_019",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the diffusion index of profit margins in the current total direction of key business indicators according to the IPC November 2022 report on the global electronics manufacturing supply chain?",
+   "answer": "87",
+   "pages": [
+    "pub_019:3"
+   ]
+  },
+  {
+   "id": "04d14102144bfa97bf1f2e41bda7986bd3f712c1_2",
+   "chain": "pub_019",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many electronics manufacturers in the North American region are experiencing rising raw material costs in the current direction of key business indicators according to the IPC November 2022 report?",
+   "answer": "87%",
+   "pages": [
+    "pub_019:5"
+   ]
+  },
+  {
+   "id": "04d14102144bfa97bf1f2e41bda7986bd3f712c1_3",
+   "chain": "pub_019",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the gap reported for material costs in the \"The View From Companies Primarily Operating in North America\" chart within the IPC November 2022 report?",
+   "answer": "9",
+   "pages": [
+    "pub_019:16"
+   ]
+  },
+  {
+   "id": "0330f7d99a9decfb3453a864ae658b4e8185a992_0",
+   "chain": "pub_020",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the purpose of the USB Cable in the Microcontrollers For Artists workshop with Joe Fowler?",
+   "answer": "USB Cable - This allows you to connect your Arduino Uno to your personal computer for programming.\nIt also provides power to the Arduino.",
+   "pages": [
+    "pub_020:10"
+   ]
+  },
+  {
+   "id": "0330f7d99a9decfb3453a864ae658b4e8185a992_1",
+   "chain": "pub_020",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the purpose of Jumper Wires in the Microcontrollers For Artists workshop with Joe Fowler?",
+   "answer": "Jumper Wires are normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.",
+   "pages": [
+    "pub_020:11"
+   ]
+  },
+  {
+   "id": "0330f7d99a9decfb3453a864ae658b4e8185a992_2",
+   "chain": "pub_020",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the types of Sensors (Inputs) shown in the image for detecting light, temperature, humidity, and tilt?",
+   "answer": "Light,Temperature,tilt,humididity",
+   "pages": [
+    "pub_020:19"
+   ]
+  },
+  {
+   "id": "0330f7d99a9decfb3453a864ae658b4e8185a992_3",
+   "chain": "pub_020",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are LEDs (Light Emitting Diodes) as described in the Microcontrollers For Artists workshop with Joe Fowler?",
+   "answer": "LEDs, being diodes, will only allow current to flow in one direction. Electricity should flow IN the Anode (LONG WIRE) and OUT the Cathode (SHORT WIRE).",
+   "pages": [
+    "pub_020:12"
+   ]
+  },
+  {
+   "id": "01ada48daaf576de7e173f212b032ab06b742e24_0",
+   "chain": "pub_021",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What countries are included in the ITSF Official tables according to the 2013 Bonzini WCS Press Kit?",
+   "answer": "Germany, France, Italy, China.",
+   "pages": [
+    "pub_021:3"
+   ]
+  },
+  {
+   "id": "01ada48daaf576de7e173f212b032ab06b742e24_1",
+   "chain": "pub_021",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What game is scheduled for Sunday at 7:00 pm during the 2013 Bonzini WCS according to the press kit?",
+   "answer": "National Teams Competition - Men’s Final.",
+   "pages": [
+    "pub_021:5"
+   ]
+  },
+  {
+   "id": "01ada48daaf576de7e173f212b032ab06b742e24_2",
+   "chain": "pub_021",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many languages is the Eurosport 2 channel available in according to the 2013 Bonzini WCS Press Kit?",
+   "answer": "16",
+   "pages": [
+    "pub_021:7"
+   ]
+  },
+  {
+   "id": "01ada48daaf576de7e173f212b032ab06b742e24_3",
+   "chain": "pub_021",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the rental price of each TST handle as detailed in the 2013 Bonzini WCS Press Kit for the TST Handle change system?",
+   "answer": "€ 2.50",
+   "pages": [
+    "pub_021:9"
+   ]
+  },
+  {
+   "id": "02930e06acb93ef2bb4e11c0e1f4677ee25e1aa9_0",
+   "chain": "pub_022",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How does the NAVFAC Southwest Commander's Brief to the Society of American Military Engineers outline the strategy for maintaining maritime superiority, focusing on strengthening naval power, high-velocity learning, and building a network of partners?",
+   "answer": "1.Strengthen naval power,\n2.High-velocity learning,\n3.Strengthen the Navy team for the future,\n4.Network of partners.",
+   "pages": [
+    "pub_022:2"
+   ]
+  },
+  {
+   "id": "02930e06acb93ef2bb4e11c0e1f4677ee25e1aa9_1",
+   "chain": "pub_022",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many USAF ROICCs are indicated in the 100 Points of Delivery for Localized Engineering, Facility Services, and Contracting by NAVFAC?",
+   "answer": "9",
+   "pages": [
+    "pub_022:3"
+   ]
+  },
+  {
+   "id": "02930e06acb93ef2bb4e11c0e1f4677ee25e1aa9_2",
+   "chain": "pub_022",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of funds is allocated to the Navy Installations Command according to NAVFAC’s Supported Commands by NAVFAC Southwest?",
+   "answer": "43%",
+   "pages": [
+    "pub_022:4"
+   ]
+  },
+  {
+   "id": "02930e06acb93ef2bb4e11c0e1f4677ee25e1aa9_3",
+   "chain": "pub_022",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the Southwest Region major programs mentioned in the NAVFAC Southwest Commander's Brief to Society of American Military Engineer's San Diego Post?",
+   "answer": "1.USMC INFRASTRUCTURE RESET,\n2.LITTORAL- COMBAT SHIP,\n3.MARITIME SURVEILLANCE,\n4.JOINT STRIKE FIGHTER,\n5.KC-46,\n6.NAVAL SPECIALWARFARE,",
+   "pages": [
+    "pub_022:7"
+   ]
+  },
+  {
+   "id": "0487dcb861f03c1c838213788c0ab0b7e2cb0715_0",
+   "chain": "pub_023",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many projects have been delivered in software development by Future Processing?",
+   "answer": "over 700.",
+   "pages": [
+    "pub_023:2"
+   ]
+  },
+  {
+   "id": "0487dcb861f03c1c838213788c0ab0b7e2cb0715_1",
+   "chain": "pub_023",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is included in the backend technology according to Future Processing's software development expertise?",
+   "answer": ".NET, Java, Node.js",
+   "pages": [
+    "pub_023:7"
+   ]
+  },
+  {
+   "id": "0487dcb861f03c1c838213788c0ab0b7e2cb0715_2",
+   "chain": "pub_023",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What aspects of the requirements are included in the Best Practices of Software Development (BPSD) according to the Future Processing document?",
+   "answer": "Architecture,Code,Development Environment,DevelopmentProcess,DevOps,Quality Assurance,Quality Attributes.",
+   "pages": [
+    "pub_023:11"
+   ]
+  },
+  {
+   "id": "051d54d0f3b1788c764783d1bfc6b9f3cc830ce8_0",
+   "chain": "pub_024",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the CO error for the temperatures in Table 1 of the SpecMo Workshop 2014 document?",
+   "answer": "1.8",
+   "pages": [
+    "pub_024:2"
+   ]
+  },
+  {
+   "id": "051d54d0f3b1788c764783d1bfc6b9f3cc830ce8_1",
+   "chain": "pub_024",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "When did the double cell O3 multispectral research project at FTS-Paris start in 2014?",
+   "answer": "2014",
+   "pages": [
+    "pub_024:10"
+   ]
+  },
+  {
+   "id": "051d54d0f3b1788c764783d1bfc6b9f3cc830ce8_2",
+   "chain": "pub_024",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What was the time period in",
+   "answer": "2014-2015",
+   "pages": [
+    "pub_024:10"
+   ]
+  },
+  {
+   "id": "051d54d0f3b1788c764783d1bfc6b9f3cc830ce8_3",
+   "chain": "pub_024",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the overall trend of ozone change from 1980 to 2005 according to the Scientific Assessment of Ozone Depletion 2010, WMO, as shown in the Ozone Spectroscopic Data Quality presentation?",
+   "answer": "Overall downward trend.",
+   "pages": [
+    "pub_024:7"
+   ]
+  },
+  {
+   "id": "051d54d0f3b1788c764783d1bfc6b9f3cc830ce8_4",
+   "chain": "pub_024",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "Based on the recommended data in the Ozone Spectroscopic Data Quality assessment, what is the relative retrieval bias of the UV band?",
+   "answer": "4%",
+   "pages": [
+    "pub_024:7"
+   ]
+  },
+  {
+   "id": "02ea7667e98ee1f63c04b3e0ebbd765a4b14d3d6_0",
+   "chain": "pub_025",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What systems are included in the new and improved traffic and navigation services within the SOCRATES2.0 project?",
+   "answer": "Roadsidesystems,Smartphones and in-car navigation systems.",
+   "pages": [
+    "pub_025:7"
+   ]
+  },
+  {
+   "id": "02ea7667e98ee1f63c04b3e0ebbd765a4b14d3d6_1",
+   "chain": "pub_025",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the content of activity 1 in the project setup of the SOCRATES2.0 initiative, as outlined in the V-model framework?",
+   "answer": "project management",
+   "pages": [
+    "pub_025:5"
+   ]
+  },
+  {
+   "id": "02ea7667e98ee1f63c04b3e0ebbd765a4b14d3d6_2",
+   "chain": "pub_025",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the contents of the cooperation models coordinated approach in the SOCRATES2.0 project?",
+   "answer": "Coordinate end user services.",
+   "pages": [
+    "pub_025:8"
+   ]
+  },
+  {
+   "id": "02ea7667e98ee1f63c04b3e0ebbd765a4b14d3d6_3",
+   "chain": "pub_025",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the function of the strategy table in the overview information flow within the SOCRATES2.0 project?",
+   "answer": "KPI’s,Toolbo.",
+   "pages": [
+    "pub_025:11"
+   ]
+  },
+  {
+   "id": "059a0273c9cc2aaf4d9e1d9aad6eebcfa6625c45_0",
+   "chain": "pub_026",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the size of the Amazon according to the IUCN World Parks Congress Sydney 2014?",
+   "answer": "7.8 million square kilometres",
+   "pages": [
+    "pub_026:2"
+   ]
+  },
+  {
+   "id": "059a0273c9cc2aaf4d9e1d9aad6eebcfa6625c45_1",
+   "chain": "pub_026",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What are the tools of Brazil mentioned in the IUCN World Parks Congress Sydney 2014 document for biodiversity priority areas and climate change adaptation?",
+   "answer": "The map of biodiversity priority areas partially incorporates a climate change adaptation component, and is the basis for the creation of Conservation Units since 2007.",
+   "pages": [
+    "pub_026:11"
+   ]
+  },
+  {
+   "id": "059a0273c9cc2aaf4d9e1d9aad6eebcfa6625c45_2",
+   "chain": "pub_026",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of the world's tropical rainforests is represented by the Amazon according to the information provided in the image?",
+   "answer": "53%",
+   "pages": [
+    "pub_026:4"
+   ]
+  },
+  {
+   "id": "059a0273c9cc2aaf4d9e1d9aad6eebcfa6625c45_3",
+   "chain": "pub_026",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the role of the valuation of protected areas in the Amazon biome as discussed in the IUCN World Parks Congress Sydney 2014?",
+   "answer": "maintaining and/or increasing the social, economic and environmental resilience to the impacts of climate change.",
+   "pages": [
+    "pub_026:22"
+   ]
+  },
+  {
+   "id": "04db4a5c08c5cac1e5d49dcaa872e2f24b31ff29_0",
+   "chain": "pub_027",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the functions of urban groundwater as outlined in the presentation by the International Water Association and BGR?",
+   "answer": "Water supply,Buffer function,Structural stability.",
+   "pages": [
+    "pub_027:2"
+   ]
+  },
+  {
+   "id": "04db4a5c08c5cac1e5d49dcaa872e2f24b31ff29_1",
+   "chain": "pub_027",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the threats to urban groundwater as discussed in the presentation by the International Water Association and BGR?",
+   "answer": "Pollution, Over-exploitation, Land subsidenc",
+   "pages": [
+    "pub_027:2"
+   ]
+  },
+  {
+   "id": "04db4a5c08c5cac1e5d49dcaa872e2f24b31ff29_2",
+   "chain": "pub_027",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In which year did the private extraction volume show a significant increase according to the groundwater abstraction trends in Bangkok?",
+   "answer": "1996 - 2000",
+   "pages": [
+    "pub_027:5"
+   ]
+  },
+  {
+   "id": "04db4a5c08c5cac1e5d49dcaa872e2f24b31ff29_3",
+   "chain": "pub_027",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the measures of Water supply in the context of Urban Groundwater Management and Governance?",
+   "answer": "Protect aquifers.",
+   "pages": [
+    "pub_027:6"
+   ]
+  },
+  {
+   "id": "04db4a5c08c5cac1e5d49dcaa872e2f24b31ff29_4",
+   "chain": "pub_027",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What changes occurred in the land subsidence rates in Bangkok in 1995 according to the Groundwater regulation and adaptive management case study for Bangkok?",
+   "answer": "1-3 cm/yr, 2-3 cm/yr, and over 3 cm/yr.",
+   "pages": [
+    "pub_027:7"
+   ]
+  },
+  {
+   "id": "035b9550b3330f2c24630a5f8efa2cd8c252c261_0",
+   "chain": "pub_028",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the two primary components represented in the theoretical model discussed in the Italian Geosciences Congresso SGI-SIMP 2014 presentation?",
+   "answer": "Net Mass Balance and Equilibrium Line Altitude.",
+   "pages": [
+    "pub_028:3"
+   ]
+  },
+  {
+   "id": "035b9550b3330f2c24630a5f8efa2cd8c252c261_1",
+   "chain": "pub_028",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Why was the theoretical model implemented in the context of the Italian Geosciences Congresso SGI-SIMP 2014 to study glacier dynamics?",
+   "answer": "Theorical Model was implemented to redux the complex situation and focus to one aspect.",
+   "pages": [
+    "pub_028:3"
+   ]
+  },
+  {
+   "id": "035b9550b3330f2c24630a5f8efa2cd8c252c261_2",
+   "chain": "pub_028",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Which is the most studied glacier by UNIMIB DISAT according to the Italian Geosciences Congresso SGI-SIMP 2014 document?",
+   "answer": "Rutor glacier",
+   "pages": [
+    "pub_028:7"
+   ]
+  },
+  {
+   "id": "035b9550b3330f2c24630a5f8efa2cd8c252c261_3",
+   "chain": "pub_028",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How does the minimal model presented at the Congresso SGI-SIMP 2014 in Milano calculate the change in glacier length?",
+   "answer": "Lyi + 1 = Lyi + (dL/dt)yi",
+   "pages": [
+    "pub_028:11"
+   ]
+  },
+  {
+   "id": "05b1e568abe5fffd0959b936848d24d0f52e9b8a_0",
+   "chain": "pub_029",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the characteristics of Affiliate Code and QR Code in the context of enrolling students and earning commission as shown in the image?",
+   "answer": "1.Easy to enroll students, Just with one scan.2.Download, print, share your Affiliate QR Code.3.Earn attractive commission on enrolling students.",
+   "pages": [
+    "pub_029:2"
+   ]
+  },
+  {
+   "id": "05b1e568abe5fffd0959b936848d24d0f52e9b8a_1",
+   "chain": "pub_029",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the features of the OKCL Learning Companion platform?",
+   "answer": "1.A comprehensive Learning Platform to offer meaningful and joyful learning experience.2.The most\neffective, robust & secure integrated platform for Trainer & Learners.3.Create Multimedia Courses using Audio, Video, Learning Materials, Assignments, etc.4.Effective monitoring mechanism of the training & learning activities.",
+   "pages": [
+    "pub_029:13"
+   ]
+  },
+  {
+   "id": "05b1e568abe5fffd0959b936848d24d0f52e9b8a_2",
+   "chain": "pub_029",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What steps are involved in learning and assessment according to the OKCL Learning Companion platform?",
+   "answer": "Multimedia- based Videos,Reading Material,Assessment Type Content,Completion Certificate.",
+   "pages": [
+    "pub_029:15"
+   ]
+  },
+  {
+   "id": "05b1e568abe5fffd0959b936848d24d0f52e9b8a_3",
+   "chain": "pub_029",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How can the OKCL Learning Companion platform be accessed?",
+   "answer": "1.The web application can be accessed from website.2.The Android application can be downloaded from Google Play Store.",
+   "pages": [
+    "pub_029:14"
+   ]
+  },
+  {
+   "id": "02a5b57a4c7a9cab3f280da70bf789ac74dfdc23_0",
+   "chain": "pub_030",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the implied Yangarra price for 2022 EV/BOED?",
+   "answer": "$4.97",
+   "pages": [
+    "pub_030:3"
+   ]
+  },
+  {
+   "id": "02a5b57a4c7a9cab3f280da70bf789ac74dfdc23_1",
+   "chain": "pub_030",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the share price of Yangarra Resources Ltd. as of April 24, according to the Corporate Snapshot in the April 2023 presentation?",
+   "answer": "$1.86",
+   "pages": [
+    "pub_030:5"
+   ]
+  },
+  {
+   "id": "02a5b57a4c7a9cab3f280da70bf789ac74dfdc23_2",
+   "chain": "pub_030",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What was the exit debt for the year 2022?",
+   "answer": "$134 million.",
+   "pages": [
+    "pub_030:5"
+   ]
+  },
+  {
+   "id": "02a5b57a4c7a9cab3f280da70bf789ac74dfdc23_3",
+   "chain": "pub_030",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the expected free cash flow (Free CF) for 2023 according to the Yangarra Resources Ltd. Corporate Snapshot in the April 2023 presentation?",
+   "answer": "$28 million.",
+   "pages": [
+    "pub_030:5"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_0",
+   "chain": "pub_031",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What type of immune response does the innate immunity involve according to the Soligenix presentation on Innate Defense Regulators?",
+   "answer": "Rapid,non-specific response.",
+   "pages": [
+    "pub_031:3"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_1",
+   "chain": "pub_031",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the two types of cells involved in innate immunity according to the Soligenix presentation on Innate Defense Regulators?",
+   "answer": "Circulating and tissue resident cells.",
+   "pages": [
+    "pub_031:3"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_2",
+   "chain": "pub_031",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How do antibiotics interact with the innate immune system according to the Soligenix presentation on Innate Defense Regulators?",
+   "answer": "Antibiotics act in tandem with the innate immune system.",
+   "pages": [
+    "pub_031:3"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_3",
+   "chain": "pub_031",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the two chemokines mentioned in the Soligenix study related to peritoneal MRSA IP infection?",
+   "answer": "RANTES and IP-10.",
+   "pages": [
+    "pub_031:12"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_4",
+   "chain": "pub_031",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What does the y-axis represent in the graph within the Soligenix presentation on Innate Defense Regulators?",
+   "answer": "The y-axis represents the peak IL-1Ra level measured in pg/mL.",
+   "pages": [
+    "pub_031:15"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_5",
+   "chain": "pub_031",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How many different SGX94 doses are shown in the graph within the Soligenix presentation on Innate Defense Regulators?",
+   "answer": "Three different SGX94 doses are shown: 3 mg/kg, 30 mg/kg, and 240 mg/kg.",
+   "pages": [
+    "pub_031:15"
+   ]
+  },
+  {
+   "id": "008179ae43fe6605078e2dfbc1e02a2bfb1f3f48_6",
+   "chain": "pub_031",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "Which NHP in the Soligenix presentation on Anti-Inflammatory Dose Response shows a higher peak IL-1Ra at the dose of 30 mg/kg?",
+   "answer": "NHP #1501",
+   "pages": [
+    "pub_031:15"
+   ]
+  },
+  {
+   "id": "03181f25690efd8f9d1f241a4cb9837db4ab9e20_0",
+   "chain": "pub_032",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the projected annual cybercrime cost to the world by 2025 according to the e-Governance Conference in Tallinn, Estonia?",
+   "answer": "$10.5 trillion",
+   "pages": [
+    "pub_032:3"
+   ]
+  },
+  {
+   "id": "03181f25690efd8f9d1f241a4cb9837db4ab9e20_2",
+   "chain": "pub_032",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What time is the video call with the customer in the \"A Day in The Life\" timeline provided by Intel IT?",
+   "answer": "3:00p",
+   "pages": [
+    "pub_032:4"
+   ]
+  },
+  {
+   "id": "03181f25690efd8f9d1f241a4cb9837db4ab9e20_3",
+   "chain": "pub_032",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the security assurance & features of Intel products as described in the e-Governance Conference presentation in Tallinn, Estonia?",
+   "answer": "BUILD,TRANSFER,OPERATE,RETIRE.",
+   "pages": [
+    "pub_032:8"
+   ]
+  },
+  {
+   "id": "03500be8791067ef26bfcd24c65d3cee9c9eb741_0",
+   "chain": "pub_033",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Where do I need to register my device before placing it on the NI market according to the BSI UKCA Conformity Assessment Model?",
+   "answer": "MHRA",
+   "pages": [
+    "pub_033:4"
+   ]
+  },
+  {
+   "id": "03500be8791067ef26bfcd24c65d3cee9c9eb741_1",
+   "chain": "pub_033",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the registration date for Class I medical devices and General IVDs according to the MHRA registration requirements?",
+   "answer": "01 January 2022",
+   "pages": [
+    "pub_033:5"
+   ]
+  },
+  {
+   "id": "03500be8791067ef26bfcd24c65d3cee9c9eb741_2",
+   "chain": "pub_033",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "In GB, how long is the CE marking valid until according to the BSI UKCA Conformity Assessment Model?",
+   "answer": "Until 30 Jun 2023",
+   "pages": [
+    "pub_033:7"
+   ]
+  },
+  {
+   "id": "03500be8791067ef26bfcd24c65d3cee9c9eb741_3",
+   "chain": "pub_033",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the next step in the Full conformity assessment process after Final review in the BSI UKCA Conformity Assessment Model?",
+   "answer": "Decision making",
+   "pages": [
+    "pub_033:11"
+   ]
+  },
+  {
+   "id": "046b484106fa2683e015153dfd8d791b87b3c564_0",
+   "chain": "pub_034",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the five levels of the Hierarchical Model of HRMS Transformation as presented in Part 2 of the HRtech.sg presentation by Darwinbox?",
+   "answer": "Physiological, Safety/Security, Belonging, Self-Esteem, Self-Actualization.",
+   "pages": [
+    "pub_034:4"
+   ]
+  },
+  {
+   "id": "046b484106fa2683e015153dfd8d791b87b3c564_1",
+   "chain": "pub_034",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What does the \"System of Productivity\" include in the context of the Ultimate Guide to ROI of HRMS?",
+   "answer": "Core HRIS, which caters to the essentials like employee data.",
+   "pages": [
+    "pub_034:4"
+   ]
+  },
+  {
+   "id": "046b484106fa2683e015153dfd8d791b87b3c564_2",
+   "chain": "pub_034",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is People Analytics according to the Ultimate Guide to ROI of HRMS by Darwinbox?",
+   "answer": "With advanced data analytics, your HRMS can become the hub of “people intelligence”, unleashing your ability to model certain events and take proactive action. You can potentially predict attrition, plug possible knowledge gaps with timely training, and other oracular tricks.",
+   "pages": [
+    "pub_034:5"
+   ]
+  },
+  {
+   "id": "046b484106fa2683e015153dfd8d791b87b3c564_3",
+   "chain": "pub_034",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the data owner of Employee NPS in the context of the HRMS transformation guide by Darwinbox?",
+   "answer": "Employees",
+   "pages": [
+    "pub_034:8"
+   ]
+  },
+  {
+   "id": "0599c55a8d08459b832c7729c25e60d3fcf0fe34_0",
+   "chain": "pub_035",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "In the document \"Liquid Gas: Making the 'Just Transition' more sustainable for rural Ireland,\" where are LPG & BioLPG used?",
+   "answer": "Homes, Leisure, Farms, Hospitality, Industry, Transport",
+   "pages": [
+    "pub_035:4"
+   ]
+  },
+  {
+   "id": "0599c55a8d08459b832c7729c25e60d3fcf0fe34_1",
+   "chain": "pub_035",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the uses of LPG and BioLPG as outlined in the Liquid Gas Ireland report on making the 'Just Transition' more sustainable for rural Ireland?",
+   "answer": "Space Heating,Automotive Fuelling,Water Heating,Power Generation,Cooking,Industrial Processin.",
+   "pages": [
+    "pub_035:4"
+   ]
+  },
+  {
+   "id": "0599c55a8d08459b832c7729c25e60d3fcf0fe34_2",
+   "chain": "pub_035",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of rural buildings in Ireland were built before 1980 according to the document on the benefits of LPG and BioLPG to rural Ireland?",
+   "answer": "40%",
+   "pages": [
+    "pub_035:11"
+   ]
+  },
+  {
+   "id": "0599c55a8d08459b832c7729c25e60d3fcf0fe34_3",
+   "chain": "pub_035",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of properties located in rural Ireland are off the gas grid according to the Liquid Gas Ireland report?",
+   "answer": "65%",
+   "pages": [
+    "pub_035:11"
+   ]
+  },
+  {
+   "id": "015834912780c3a83a8c27aa66c52252994a8b16_0",
+   "chain": "pub_036",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What was the EBITDA for the period October-December 2022 in the W5 Solutions Year-End Report for January-December 2022?",
+   "answer": "9.3 MSEK",
+   "pages": [
+    "pub_036:3"
+   ]
+  },
+  {
+   "id": "015834912780c3a83a8c27aa66c52252994a8b16_1",
+   "chain": "pub_036",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many orders were received in the entire year of 2022 according to the W5 Solutions Year-End Report for January-December 2022, as detailed in the financial overview section?",
+   "answer": "208",
+   "pages": [
+    "pub_036:3"
+   ]
+  },
+  {
+   "id": "015834912780c3a83a8c27aa66c52252994a8b16_2",
+   "chain": "pub_036",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the total order book amount in SEK according to the W5 Solutions Year-End Report for January-December 2022?",
+   "answer": "297 million SEK.",
+   "pages": [
+    "pub_036:4"
+   ]
+  },
+  {
+   "id": "015834912780c3a83a8c27aa66c52252994a8b16_3",
+   "chain": "pub_036",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the business idea of W5 Solutions as outlined in the W5 Solutions Year-End Report January-December 2022?",
+   "answer": "Through dedicated work and innovative ideas, we will provide solutions that make our society a better and safer place.",
+   "pages": [
+    "pub_036:6"
+   ]
+  },
+  {
+   "id": "011d63ccb0a9d4bf4acb930130cab628f8257a80_0",
+   "chain": "pub_037",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the characteristics of the HTTP API as described in the SUSECON23 presentation on SUSE Manager automation possibilities?",
+   "answer": "1.New JSON over HTTP API, easier to consume than XML-RPC API.\n2.Introduced in Uyuni 2022.05, supported in SUSE Manager 4.3.",
+   "pages": [
+    "pub_037:5"
+   ]
+  },
+  {
+   "id": "011d63ccb0a9d4bf4acb930130cab628f8257a80_1",
+   "chain": "pub_037",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "When is the initial release date mentioned in the SUSECON23 presentation?",
+   "answer": "December 2022",
+   "pages": [
+    "pub_037:23"
+   ]
+  },
+  {
+   "id": "011d63ccb0a9d4bf4acb930130cab628f8257a80_2",
+   "chain": "pub_037",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What's new in version 0.1.1 of the SUSECON23 roadmap, specifically regarding the added client role?",
+   "answer": "Added client role.",
+   "pages": [
+    "pub_037:23"
+   ]
+  },
+  {
+   "id": "04b7109c3df828764a27acd68e32f0b0928d704d_0",
+   "chain": "pub_038",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What category has the highest weight in the Innovation Maturity Assessment according to the Global Innovation Institute (GInI) Guidebook?",
+   "answer": "Outcomes",
+   "pages": [
+    "pub_038:8"
+   ]
+  }
+ ],
+ "trial_names": {
+  "pub_039": "0112ca2699d66e29e4030467d283e111e8460785.pdf",
+  "pub_040": "04588cc917dbf3cfe0f760b7460baf798270be21.pdf",
+  "pub_041": "00e957f8d92df41cce41fa6f0860beeb63a2bc0d.pdf",
+  "pub_042": "00476779215f7c5dfc33c26f82359defa7fb09a4.pdf",
+  "pub_043": "0560f63f5c697379aca014bcbde62bc56ce002c0.pdf",
+  "pub_044": "015080023c12881bbdaba9a10869fe1b7abb392b.pdf",
+  "pub_045": "015629bf22e394df0ea1e3e162e3d5bef341415f.pdf",
+  "pub_046": "025d29820e87212c70835c906ec824ed69687b11.pdf"
+ },
+ "trial": [
+  {
+   "id": "0112ca2699d66e29e4030467d283e111e8460785_0",
+   "chain": "pub_039",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the content of BROWSE & FILTER in the Epidemic Sound music catalog?",
+   "answer": "Head over to Browse and narrow down your search result by filtering. Choose genre, mood, tempo etc.",
+   "pages": [
+    "pub_039:4"
+   ]
+  },
+  {
+   "id": "0112ca2699d66e29e4030467d283e111e8460785_1",
+   "chain": "pub_039",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "How is the PLAYLISTS function configured in the Epidemic Sound music service platform?",
+   "answer": "Create PLAYLISTS in your Projects under My Music. Save tracks by hitting the +icon next to a track and choose the playlist of your choice. COLLABORATIVE PROJECTS can be shared with your team or client.",
+   "pages": [
+    "pub_039:6"
+   ]
+  },
+  {
+   "id": "0112ca2699d66e29e4030467d283e111e8460785_2",
+   "chain": "pub_039",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the DOWNLOAD function in the Epidemic Sound Player tips?",
+   "answer": "Hit the DOWNLOAD button to download individual tracks (full mix and/or STEMS). All tracks can be downloaded in WAV or MP3- FORMAT, you can change this under your settings in the player.",
+   "pages": [
+    "pub_039:6"
+   ]
+  },
+  {
+   "id": "0112ca2699d66e29e4030467d283e111e8460785_3",
+   "chain": "pub_039",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What does the QUICK SEARCH feature in the Epidemic Sound Player allow users to do?",
+   "answer": "Use the QUICK SEARCH bar to search for a specific track or genre.",
+   "pages": [
+    "pub_039:6"
+   ]
+  },
+  {
+   "id": "04588cc917dbf3cfe0f760b7460baf798270be21_0",
+   "chain": "pub_040",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many smart objects per person on the planet are projected by 2030 according to the AI market and data management context presented?",
+   "answer": "29",
+   "pages": [
+    "pub_040:2"
+   ]
+  },
+  {
+   "id": "04588cc917dbf3cfe0f760b7460baf798270be21_1",
+   "chain": "pub_040",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many vehicles will be connected by 2030 according to the extended reality keynote presentation?",
+   "answer": "2.5 billion",
+   "pages": [
+    "pub_040:4"
+   ]
+  },
+  {
+   "id": "04588cc917dbf3cfe0f760b7460baf798270be21_2",
+   "chain": "pub_040",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What will be the #1 delivery method in 2030 according to the forecast in the AI and technology trends presentation?",
+   "answer": "drones",
+   "pages": [
+    "pub_040:5"
+   ]
+  },
+  {
+   "id": "04588cc917dbf3cfe0f760b7460baf798270be21_3",
+   "chain": "pub_040",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many jobs will be replaced by robots by 2030 according to the presentation highlighting the impact of AI and robotics on job markets?",
+   "answer": "20000000",
+   "pages": [
+    "pub_040:6"
+   ]
+  },
+  {
+   "id": "00e957f8d92df41cce41fa6f0860beeb63a2bc0d_0",
+   "chain": "pub_041",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the characteristic of the \"Diamond\" open access model in the Economics of Academic Publishing Open Access Trends Placemats?",
+   "answer": "In the Diamond model, articles are immediately open to the author or institution at no cost using a CC-BY license.",
+   "pages": [
+    "pub_041:2"
+   ]
+  },
+  {
+   "id": "00e957f8d92df41cce41fa6f0860beeb63a2bc0d_1",
+   "chain": "pub_041",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the limitations of the \"Bronze\" open access model as described in the Economics of Academic Publishing Open Access Trends Placemats?",
+   "answer": "In the Bronze model, the article is free to read at no cost at the publisher's discretion and can change status to closed access at any time.",
+   "pages": [
+    "pub_041:2"
+   ]
+  },
+  {
+   "id": "00e957f8d92df41cce41fa6f0860beeb63a2bc0d_2",
+   "chain": "pub_041",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Who are the participants in Open Science as outlined in the START CENTER Open Access Ecosystem and Decision Factors?",
+   "answer": "Authors,publishers,funders,institutions, and readers interact within the cycle to access information.",
+   "pages": [
+    "pub_041:2"
+   ]
+  },
+  {
+   "id": "00e957f8d92df41cce41fa6f0860beeb63a2bc0d_3",
+   "chain": "pub_041",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the Cons of pre-prints according to the Trends in Academic Publishing: Pre-Prints infographic?",
+   "answer": "1.Lack of peer review can lead to dissemination of inaccurate information.\n2.Speed may be prioritized over evidence quality and credibility.\n3.1/5 of journals do not allow pre-print publishing before submission and up to 2/5 have unclear pre-print policies.",
+   "pages": [
+    "pub_041:4"
+   ]
+  },
+  {
+   "id": "00476779215f7c5dfc33c26f82359defa7fb09a4_0",
+   "chain": "pub_042",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the risk categories of USA Mussels according to the 1997 Species Report Card, as depicted in the pie chart?",
+   "answer": "Secure/ApparentlySecure, Presumed/PossiblyExtinct, Critically Imperiled, Imperiled, Vulnerable",
+   "pages": [
+    "pub_042:2"
+   ]
+  },
+  {
+   "id": "00476779215f7c5dfc33c26f82359defa7fb09a4_1",
+   "chain": "pub_042",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What percentage of the risk to U.S. mussels is classified as Vulnerable according to the 1997 Species Report Card?",
+   "answer": "16%",
+   "pages": [
+    "pub_042:2"
+   ]
+  },
+  {
+   "id": "00476779215f7c5dfc33c26f82359defa7fb09a4_2",
+   "chain": "pub_042",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many records were included before 2011 according to the Texas mussel?",
+   "answer": "7000",
+   "pages": [
+    "pub_042:5"
+   ]
+  },
+  {
+   "id": "00476779215f7c5dfc33c26f82359defa7fb09a4_3",
+   "chain": "pub_042",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many partners were involved in 2015 in the Texas mussel database project, including CPA, TPWD, FWS, UT-Tyler, TSU, TAMU, BIOWEST, SARA, TRA, LCRA, etc.?",
+   "answer": "10000",
+   "pages": [
+    "pub_042:5"
+   ]
+  },
+  {
+   "id": "0560f63f5c697379aca014bcbde62bc56ce002c0_0",
+   "chain": "pub_043",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "According to the invariant mass distributions of (π+ π− π0) in the COMPASS 2008 data, the graph shows which particles have the highest peak mass?",
+   "answer": "ω(782)\n",
+   "pages": [
+    "pub_043:7"
+   ]
+  },
+  {
+   "id": "0560f63f5c697379aca014bcbde62bc56ce002c0_1",
+   "chain": "pub_043",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "In the experiment of Reaction Kinematics,The data from this experiment mainly focuses on which type of proton events?",
+   "answer": "recoil proton",
+   "pages": [
+    "pub_043:8"
+   ]
+  },
+  {
+   "id": "0560f63f5c697379aca014bcbde62bc56ce002c0_2",
+   "chain": "pub_043",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "Outlook and Conclusions: What is the content of Ongoing Studies in the COMPASS collaboration's OZI violation analysis?",
+   "answer": "1.further systematic studies,2.improved background estimation (include possible coherent background),3.measurement of ω/φ spin alignment via Gottfried-Jackson angles ⇒ production mechanisms",
+   "pages": [
+    "pub_043:11"
+   ]
+  },
+  {
+   "id": "015080023c12881bbdaba9a10869fe1b7abb392b_0",
+   "chain": "pub_044",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the content of the spirit according to the Christian Development session focusing on Galatians 5:16-26?",
+   "answer": "1.Virtue - I do what’s right because my heart is right.\n2.Obedience to God.\n3.The Spirit is about others – Love thy neighbor as thyself.",
+   "pages": [
+    "pub_044:7"
+   ]
+  },
+  {
+   "id": "015080023c12881bbdaba9a10869fe1b7abb392b_1",
+   "chain": "pub_044",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the results of the Holy Spirit's work in a believer's life according to the Christian Development session on \"The Fruit of Freedom\" with a focus on Galatians 5:16-26?",
+   "answer": "Love, Joy, Peace, Forbearance, Kindness, Goodnes, Gentleness, Self-Control",
+   "pages": [
+    "pub_044:8"
+   ]
+  },
+  {
+   "id": "015080023c12881bbdaba9a10869fe1b7abb392b_2",
+   "chain": "pub_044",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is conviction according to the definitions provided in the image detailing CHARACTER, COMPLIANCE, and CONVICTION?",
+   "answer": "What I do outwardly because inwardly I believe in my heart it’s the right thing to do.",
+   "pages": [
+    "pub_044:14"
+   ]
+  },
+  {
+   "id": "015080023c12881bbdaba9a10869fe1b7abb392b_3",
+   "chain": "pub_044",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the three elements of sanctification according to the slide on Christian Development?",
+   "answer": "Walk-Led, Lifestyle, Be Holy–Set Apart",
+   "pages": [
+    "pub_044:13"
+   ]
+  },
+  {
+   "id": "015629bf22e394df0ea1e3e162e3d5bef341415f_0",
+   "chain": "pub_045",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What are the known classes included in Open-set Recognition (OSR) for training and testing periods as mentioned in the OpenAUC presentation?",
+   "answer": "Bird,Dog,Tree,Car,Human,Bus",
+   "pages": [
+    "pub_045:2"
+   ]
+  },
+  {
+   "id": "015629bf22e394df0ea1e3e162e3d5bef341415f_1",
+   "chain": "pub_045",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "What is the goal of categorizing new samples into known categories in the context of Open-set Recognition (OSR) as discussed in the OpenAUC paper?",
+   "answer": "1.Correctly classify close-set samples,2.Discriminate open-set samples from close-set ones.",
+   "pages": [
+    "pub_045:4"
+   ]
+  },
+  {
+   "id": "015629bf22e394df0ea1e3e162e3d5bef341415f_2",
+   "chain": "pub_045",
+   "kind": "single_hop",
+   "as_of": "",
+   "question": "By what means are close-set samples correctly categorized in the OpenAUC optimization process?",
+   "answer": "Multiclass classification.",
+   "pages": [
+    "pub_045:6"
+   ]
+  },
+  {
+   "id": "015629bf22e394df0ea1e3e162e3d5bef341415f_3",
+   "chain": "pub_045",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the Close-set Accuracy of the Softmax method according to Table 4 in the empirical results section of the OpenAUC optimization presentation?",
+   "answer": "78.1",
+   "pages": [
+    "pub_045:14"
+   ]
+  },
+  {
+   "id": "025d29820e87212c70835c906ec824ed69687b11_0",
+   "chain": "pub_046",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "What is the price of Package 1 in the Puttshack Group Packages?",
+   "answer": "£25 per person",
+   "pages": [
+    "pub_046:3"
+   ]
+  },
+  {
+   "id": "025d29820e87212c70835c906ec824ed69687b11_1",
+   "chain": "pub_046",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many calories are in CRISPY PRAWNS according to the Puttshack group packages menu?",
+   "answer": "58",
+   "pages": [
+    "pub_046:3"
+   ]
+  },
+  {
+   "id": "025d29820e87212c70835c906ec824ed69687b11_2",
+   "chain": "pub_046",
+   "kind": "multi_hop",
+   "as_of": "",
+   "question": "How many people can be accommodated in Vegetarian Package 1 at Puttshack's Social Events & Celebrations Lakeside?",
+   "answer": "10+ guests.",
+   "pages": [
+    "pub_046:5"
+   ]
+  }
+ ]
+}

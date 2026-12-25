@@ -1,0 +1,272 @@
+{
+ "source": "https://huggingface.co/api/models/bharatgenai/Patram1.5-7B?blobs=true",
+ "read_on": "2026-12-23",
+ "sha": "02bef1fe7f87ee19288aacca852a7314567e3d96",
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "size": 1084,
+   "blobId": "3bae4d27f2c390d3919961f9dfb3d6fc2493c92c"
+  },
+  {
+   "rfilename": "LICENSE",
+   "size": 11358,
+   "blobId": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  {
+   "rfilename": "NOTICE",
+   "size": 308,
+   "blobId": "bf29c28ff9e338c2ae135f6b10c7abc5a9e74780"
+  },
+  {
+   "rfilename": "README.md",
+   "size": 10004,
+   "blobId": "cb009cda469f8e7d139db8113d5f1add92bb76bf"
+  },
+  {
+   "rfilename": "added_tokens.json",
+   "size": 247,
+   "blobId": "9e4ed1fe43ca9861dda31fd4ba147afbeb519fd0"
+  },
+  {
+   "rfilename": "assets/benchmarks/overall-ranking.png",
+   "size": 214867,
+   "blobId": "4c8c7964495d3d67eeafa18448764217f932c287",
+   "lfs": {
+    "sha256": "314ef64b78f2fb6ca6f6e3a92c6f13759cba09ad7ba0bbba253bfc981aa19b33"
+   }
+  },
+  {
+   "rfilename": "assets/benchmarks/score-vs-size.png",
+   "size": 237734,
+   "blobId": "e22a742852093850a65751ea129316aa34b769dd",
+   "lfs": {
+    "sha256": "c037275d9474a900eea7a7118910b05df900198a31f5efc8845bafa8c3d7a5db"
+   }
+  },
+  {
+   "rfilename": "assets/capabilities/capabilities-benchmark-map.png",
+   "size": 312597,
+   "blobId": "8ecf148f61cd05ce593ec6f5ed6ec14fa793da07",
+   "lfs": {
+    "sha256": "dd1860345251531c275843313b773f140cba5f59984b65d95ae47c17ec73b323"
+   }
+  },
+  {
+   "rfilename": "chat_template.jinja",
+   "size": 3168,
+   "blobId": "e8a407f650746404ecd9fe54fb8fd578e5e37083"
+  },
+  {
+   "rfilename": "config.json",
+   "size": 2608,
+   "blobId": "4f76f6a4af1d318319532b47ec60fb7da1457998"
+  },
+  {
+   "rfilename": "configuration_patram15.py",
+   "size": 8790,
+   "blobId": "76a8a9f122deba417361de6035b80e48c2a06546"
+  },
+  {
+   "rfilename": "examples/assets/budget-glance.png",
+   "size": 1202882,
+   "blobId": "582e35de759393d8a08342dad88dea1291531d1a",
+   "lfs": {
+    "sha256": "304e17f16b62c1e36a96be59e10110c1193db729ab263ba56aa89de012ea8680"
+   }
+  },
+  {
+   "rfilename": "examples/assets/budget-pie-2025-26.png",
+   "size": 151202,
+   "blobId": "a0b3233915a4c5ff67f7d42e9921328066e57902",
+   "lfs": {
+    "sha256": "a98ed41c887cf8165b02e06baa5e6ffb70550be70372f20c41e8b898a125fe35"
+   }
+  },
+  {
+   "rfilename": "examples/assets/budget-pie-2026-27.png",
+   "size": 149429,
+   "blobId": "5216f26e5105de910b42e84545cbc2a7aefffd98",
+   "lfs": {
+    "sha256": "a55aa7634114bf3374208c6a66c0ab8347867ee219bc4b71a1ddc86f5f5bb511"
+   }
+  },
+  {
+   "rfilename": "examples/assets/electricity-bill.png",
+   "size": 709048,
+   "blobId": "988b3cffc6aac878e3179479be054cb0d37d7ea6",
+   "lfs": {
+    "sha256": "a117d1e345f295abd2abd32d6c72c2cfad97dcbc2a4536fdd1b67134ea0add46"
+   }
+  },
+  {
+   "rfilename": "examples/assets/lab-report.png",
+   "size": 1113384,
+   "blobId": "8c887e693892351811045b7fd75da7c166f984cb",
+   "lfs": {
+    "sha256": "6eff2dbef9f3b2f3e77840e50afae79c3dfd22f008ec9a1ed60b46d2f7496ca4"
+   }
+  },
+  {
+   "rfilename": "examples/assets/lecture.mp4",
+   "size": 274648,
+   "blobId": "3ba2bccc3201d87ec05a7a7d73dd3e283afcd847",
+   "lfs": {
+    "sha256": "6e731d53f60155fb593f3dd616756c21db228e2763ee29cf075aff99cdc18a27"
+   }
+  },
+  {
+   "rfilename": "examples/assets/ncert-contents.png",
+   "size": 649152,
+   "blobId": "ecf63e17c724c4f2c93462033521c8f1f81bccfa",
+   "lfs": {
+    "sha256": "afd11b778a9d8c378e2672129a5125a393327c8c6351d6cd2427bc7b70c75f62"
+   }
+  },
+  {
+   "rfilename": "examples/assets/uidai-form.png",
+   "size": 1186972,
+   "blobId": "f8d15890b4b8e9744517aae6aa5add9c84863e9c",
+   "lfs": {
+    "sha256": "24285467e9a49058f91ebb5097615a415102e1e6ac61855a417e21e6b59c744d"
+   }
+  },
+  {
+   "rfilename": "examples/hf_examples.py",
+   "size": 8426,
+   "blobId": "f3765a6fae9a5cb7025ea13cbcb0716b06933b3b"
+  },
+  {
+   "rfilename": "examples/inference_hf.py",
+   "size": 6535,
+   "blobId": "7ca559bfdfbd3b7b52c9479b1c275e6795f0a525"
+  },
+  {
+   "rfilename": "examples/vllm_examples.py",
+   "size": 3477,
+   "blobId": "410616983fe3ddb161ce829f129314c15e86a9cc"
+  },
+  {
+   "rfilename": "generation_config.json",
+   "size": 182,
+   "blobId": "f915c19f09e8fa35bc43c84fb7bd9c8755c43432"
+  },
+  {
+   "rfilename": "image_processing_patram15.py",
+   "size": 12227,
+   "blobId": "d6a219311e08642b61508096b08dc1841a83eed9"
+  },
+  {
+   "rfilename": "merges.txt",
+   "size": 916646,
+   "blobId": "354558edcdbd64ca7abd407b8be3d5d09d39d781"
+  },
+  {
+   "rfilename": "model-00001-of-00003.safetensors",
+   "size": 5345889864,
+   "blobId": "02025e8f2f52eb5fe1d240f9535ac402b74d0c70",
+   "lfs": {
+    "sha256": "d9845d118eb2975699d9c0327d91e610e9b69f5b41a0849bf309806d334b81cf"
+   }
+  },
+  {
+   "rfilename": "model-00002-of-00003.safetensors",
+   "size": 5362857312,
+   "blobId": "c857773e9cd881b0a0d7bd52a1e56adbb966a97f",
+   "lfs": {
+    "sha256": "67f66d932e7ce6ce76216c9645222f28b4a8ab21ffbe9b662254cd0831d07678"
+   }
+  },
+  {
+   "rfilename": "model-00003-of-00003.safetensors",
+   "size": 4812910504,
+   "blobId": "7c3f40575cb080fd6bac3339e6cdfa965ea4fc70",
+   "lfs": {
+    "sha256": "1b34294b38bc6f7e16f45a5f044162785aff17323857cd64df77b5a88f6055b3"
+   }
+  },
+  {
+   "rfilename": "model.safetensors.index.json",
+   "size": 62180,
+   "blobId": "b73db266a4d6e894421dc32ee10c3a111d3ac553"
+  },
+  {
+   "rfilename": "modeling_patram15.py",
+   "size": 46298,
+   "blobId": "13eea1d56714d8860c829995c68f9e6d2063eae4"
+  },
+  {
+   "rfilename": "preprocessor_config.json",
+   "size": 567,
+   "blobId": "312ff2dcc083edbf67121afa2bda33d226bb2fbd"
+  },
+  {
+   "rfilename": "processing_patram15.py",
+   "size": 10645,
+   "blobId": "8d3dfd5208f3e3774e4e6d4fc9a553c94530d753"
+  },
+  {
+   "rfilename": "processor_config.json",
+   "size": 306,
+   "blobId": "e2666accc7fb36314d8dedc166cb4b3a50a07594"
+  },
+  {
+   "rfilename": "special_tokens_map.json",
+   "size": 802,
+   "blobId": "68dc588a68f4b30b460d372665a53ef2a5a20d1d"
+  },
+  {
+   "rfilename": "tokenizer.json",
+   "size": 7139097,
+   "blobId": "dccdc7050a6502c2b399e9208f66e6486323603d",
+   "lfs": {
+    "sha256": "66a2ca893023286be67ffec59c9c565e16a8479253822efbd1838cf29795885a"
+   }
+  },
+  {
+   "rfilename": "tokenizer_config.json",
+   "size": 6470,
+   "blobId": "ee7d616e36014b5437b36cc61d06702d168dc229"
+  },
+  {
+   "rfilename": "video_preprocessor_config.json",
+   "size": 995,
+   "blobId": "1fcb1f3cd8d7d1f12001038235653d016b8515be"
+  },
+  {
+   "rfilename": "video_processing_patram15.py",
+   "size": 21205,
+   "blobId": "d555e7fd918ede3feb8dc926cf2852ad52faf271"
+  },
+  {
+   "rfilename": "vision_ops_patram15.py",
+   "size": 3650,
+   "blobId": "0b8285a45f986f8f813eb69154b69d19656d596c"
+  },
+  {
+   "rfilename": "vllm_patch/chat_template_trained.jinja",
+   "size": 3168,
+   "blobId": "e8a407f650746404ecd9fe54fb8fd578e5e37083"
+  },
+  {
+   "rfilename": "vllm_patch/launch_vllm.sh",
+   "size": 2839,
+   "blobId": "41e57547491acae666ea914b2bc644d02b661d89"
+  },
+  {
+   "rfilename": "vllm_patch/patram15_vllm0.30.0_patched.py",
+   "size": 96380,
+   "blobId": "4c6b7819b9d1de1a80f9391e73c5c608c1414e36"
+  },
+  {
+   "rfilename": "vllm_patch/register_arch.py",
+   "size": 1630,
+   "blobId": "23ef1f8b8e80bfc8f1758fcda82d8ffed12f8ec5"
+  },
+  {
+   "rfilename": "vocab.json",
+   "size": 1611079,
+   "blobId": "ad5a7bb9f6c5e35514c546d69c87f542b642d2f1"
+  }
+ ]
+}

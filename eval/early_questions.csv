@@ -1,0 +1,21 @@
+id,subject,question,answer,governing,newest_in_subject,newest_has_answer
+E01,travel claims,An officer who is their own controlling officer sends a travel claim. Which date counts as the date of submission?,The date it is presented at the Treasury or Cash Section,doe_191,doe_188,no
+E02,travel claims,The officer and the family travelled separately. Is the time limit counted separately for each journey?,"Yes, separately for each journey",doe_191,doe_188,no
+E03,travel claims,What is the time limit for a travel claim on retirement?,180 days after the journey is completed,doe_188,doe_188,yes
+E04,travel claims,What is the time limit for a travel claim for a tour?,60 days after the journey is completed,doe_188,doe_188,yes
+E05,staff cars,What is the highest net dealer price for a petrol staff car?,Rs 10 lakh,doe_150,doe_150,yes
+E06,staff cars,An officer with a staff car takes additional charge of another post. Can a second vehicle be provided?,No,doe_151,doe_150,no
+E07,staff cars,At what level is the decision to buy a new staff car taken?,"Administrative Secretary, in consultation with the Financial Advisor",doe_153,doe_150,no
+E08,staff cars,"Is Department of Expenditure approval needed for a staff car for a Mission abroad within sanctioned strength and price ceiling?",No,doe_153,doe_150,no
+E09,transport allowance,"An employee in Pay Level 2 drawing Rs 24,200 works in a city listed in the annexure. What is the monthly transport allowance?",Rs 3600 plus DA,doe_167,doe_163,yes
+E10,transport allowance,"An employee in Pay Level 1 drawing Rs 18,000 works at a place not listed in the annexure. What is the monthly transport allowance?",Rs 900 plus DA,doe_168,doe_163,yes
+E11,transport allowance,What is the monthly transport allowance for Pay Level 10 in a city listed in the annexure?,Rs 7200 plus DA,doe_168,doe_163,yes
+E12,transport allowance,Is transport allowance paid when suspension covers the whole calendar month?,No,doe_168,doe_163,yes
+E13,foreign visits,Does a Joint Secretary going abroad for a training programme need Screening Committee approval?,No,doe_090,doe_087,no
+E14,foreign visits,How long before departure must a foreign visit proposal arrive?,"15 days before, and not later than 5 days before",doe_087,doe_087,yes
+E15,foreign visits,Is the number of foreign visits of an officer counted by calendar year or financial year?,Calendar year,doe_090,doe_087,no
+E16,dearness allowance,What is the dearness allowance rate from 1 July 2026 for an employee still on 5th Pay Commission scales?,497% of basic pay,doe_029,tie of three,tie
+E17,dearness allowance,What is the dearness allowance rate from 1 July 2026 for an employee still on 6th Pay Commission scales?,269% of basic pay,doe_030,tie of three,tie
+E18,air tickets,Within what time after the journey must the employee submit the certificate for the air ticket?,72 hours,doe_004,doe_004,yes
+E19,boarding pass,An employee on tour cannot produce the boarding pass. What can be submitted instead?,A self declaration certificate,doe_190,doe_190,yes
+E20,boarding pass,Who countersigns the self declaration for an official below Under Secretary level?,The Controlling Officer,doe_190,doe_190,yes

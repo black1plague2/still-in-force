@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Still in Force</title>
+<meta name="description" content="Ask what a government order said on a given day, and see the page the answer comes from.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#q">Go to the question box</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="ink" x="-6%" y="-12%" width="112%" height="124%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="grain"/>
+    <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -4 3.5" result="worn"/>
+    <feComposite in="SourceGraphic" in2="worn" operator="in" result="pressed"/>
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="3" result="wobble"/>
+    <feDisplacementMap in="pressed" in2="wobble" scale="1.4"/>
+  </filter>
+</svg>
+
+<header class="cover">
+  <div class="cover-title">
+    <h1>Still in Force</h1>
+    <p class="cover-sub">Find the rule for the day you ask about</p>
+    <p class="cover-waking js-waking" role="status"></p>
+  </div>
+  <div class="cover-side">
+    <dl class="cover-fields">
+      <div><dt>In this file</dt><dd class="js-counts">&nbsp;</dd></div>
+      <div><dt>Patram, the page reader</dt><dd class="js-patram">&nbsp;</dd></div>
+    </dl>
+    <label class="btn own-btn" for="files">Add your own orders</label>
+  </div>
+</header>
+
+<main class="file">
+  <section class="sheet wanted" id="wanted" aria-label="Papers called for" hidden></section>
+
+  <section class="sheet band" aria-label="Ask">
+    <svg class="tag" viewBox="0 0 120 70" width="120" height="70" aria-hidden="true" focusable="false">
+      <path d="M92 44 C70 30 52 6 8 10" fill="none" stroke="#3a3324" stroke-width="6" stroke-linecap="round"/>
+      <path d="M92 44 C70 30 52 6 8 10" fill="none" stroke="#efe9d8" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="-4" y="5" width="22" height="9" transform="rotate(-6 7 10)" fill="#8d9096" stroke="#3a3324" stroke-width="1.2"/>
+      <circle cx="92" cy="44" r="9" fill="#7c683f" stroke="#3a3324" stroke-width="1.5"/>
+      <circle cx="92" cy="44" r="4" fill="#3a3324"/>
+    </svg>
+
+    <div class="own">
+      <input id="files" class="files" type="file" accept="application/pdf,.pdf" multiple aria-label="Add your own orders as PDF files">
+      <label class="own-inline" for="files">Add your own orders</label>
+      <div id="own-panel" class="own-panel" aria-live="polite"></div>
+    </div>
+
+    <form id="ask" class="ask" novalidate>
+      <label class="mark" for="q">Question</label>
+      <div class="ask-row">
+        <textarea id="q" name="q" rows="1" maxlength="400" autocomplete="off" spellcheck="true"
+                  placeholder="Write your question here" aria-describedby="q-note"></textarea>
+        <button class="btn btn-ink" type="submit">Find the rule</button>
+      </div>
+      <p id="q-note" class="note-line" role="alert"></p>
+    </form>
+
+    <div class="dayhead">
+      <label class="mark" for="on">As on</label>
+      <input id="on" type="text" autocomplete="off" spellcheck="false" aria-describedby="on-help on-note">
+      <div class="rail-steps">
+        <button class="btn" type="button" id="earlier">Earlier order</button>
+        <button class="btn" type="button" id="later">Later order</button>
+        <button class="btn" type="button" id="today">Today</button>
+      </div>
+      <p class="legend">
+        <span><span class="key key-order" aria-hidden="true">1</span> order in these papers</span>
+        <span><span class="key key-missing" aria-hidden="true">?</span> named but missing</span>
+        <a class="to-wanted" id="to-wanted" href="/?view=wanted">See every missing order</a>
+      </p>
+      <p id="on-note" class="note-line" role="alert"></p>
+      <p id="on-help" class="sr">Type a day, such as 1 June 2021, or move the red pin on the line of years.</p>
+    </div>
+  </section>
+
+  <div class="sheet daystick" id="rail">
+    <div class="track" id="track" role="slider" tabindex="0" aria-label="The day you ask about"
+         aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-describedby="track-keys"
+         title="Drag or tap to pick a day. Arrow keys move one day.">
+      <div class="track-in" id="track-in"></div>
+    </div>
+    <p id="track-keys" class="sr">Arrow keys move one day. With Shift, one month. Page Up moves one year later, Page Down one year earlier. Home goes to the first order, End to today.</p>
+    <div class="now" id="now" aria-hidden="true" hidden>
+      <p class="now-rule" id="now-rule"></p>
+      <p class="now-stamp"><b id="now-stamp"></b><span id="now-sub"></span></p>
+    </div>
+  </div>
+
+  <section class="sheet note" id="note" aria-label="Answer">
+    <div id="answer"></div>
+  </section>
+
+  <section class="papers" id="papers" aria-label="The page"></section>
+</main>
+
+<p id="say" class="sr" aria-live="polite" aria-atomic="true"></p>
+
+<footer class="foot">
+  <dl class="cover-fields foot-fields">
+    <div><dt>In this file</dt><dd class="js-counts">&nbsp;</dd></div>
+    <div><dt>Patram, the page reader</dt><dd class="js-patram">&nbsp;</dd></div>
+  </dl>
+  <label class="btn own-btn foot-own" for="files">Add your own orders</label>
+  <p id="foot-note"></p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>

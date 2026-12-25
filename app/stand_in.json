@@ -1,0 +1,28 @@
+{
+ "note": "Written by hand from the page pictures while Patram is not connected. Not results. The dates, stamps and timelines are worked out by the real ledger code.",
+ "hero": {"old": {"doc": "doe_212", "page": 1, "mark": [0.643, 0.7]}, "new": {"doc": "doe_211", "page": 1, "mark": [0.793, 0.873]}},
+ "questions": [
+  {"question": "What is the most a laptop for an officer may cost?",
+   "answers": [
+    {"doc": "doe_215", "page": 1, "answer": "Rs 70,000, software included", "mark": [0.391, 0.412]},
+    {"doc": "doe_214", "page": 1, "answer": "Rs 80,000, software included", "mark": [0.403, 0.435]},
+    {"doc": "doe_212", "page": 1, "answer": "Rs 1,00,000 plus taxes. Rs 1,30,000 if more than 40% is made in India", "mark": [0.643, 0.7]},
+    {"doc": "doe_211", "page": 1, "answer": "Rs 1,50,000 plus taxes. Rs 1,80,000 if more than 40% is made in India", "mark": [0.793, 0.873]}]},
+  {"question": "How long does a retired employee have to claim the retirement journey?",
+   "answers": [
+    {"doc": "doe_191", "page": 1, "answer": "60 days after the journey is completed", "mark": [0.268, 0.412]},
+    {"doc": "doe_188", "page": 1, "answer": "180 days after the journey is completed", "mark": [0.457, 0.533]}]},
+  {"question": "How long does an employee have to submit a travel claim for a tour?",
+   "answers": [{"doc": "doe_191", "page": 1, "answer": "60 days after the journey is completed", "mark": [0.268, 0.412]}]},
+  {"question": "What is the dearness allowance for an employee still on the 5th Pay Commission scales?",
+   "answers": [
+    {"doc": "doe_040", "page": 1, "answer": "466% of basic pay", "mark": null},
+    {"doc": "doe_037", "page": 1, "answer": "474% of basic pay", "mark": null},
+    {"doc": "doe_034", "page": 1, "answer": "483% of basic pay", "mark": [0.303, 0.39]},
+    {"doc": "doe_029", "page": 1, "answer": "497% of basic pay", "mark": [0.316, 0.406]}]},
+  {"question": "What is the monthly telephone limit for a Deputy Secretary?",
+   "refuse": {"status": "chain_incomplete", "missing_date": "2018-03-26", "cited_in": {"doc": "doe_137", "page": 1}}},
+  {"question": "How many days of child care leave can a woman employee take?",
+   "refuse": {"status": "not_in_papers"}}
+ ]
+}
