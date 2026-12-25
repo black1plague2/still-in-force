@@ -51,7 +51,7 @@ Reading alone does not solve it. We let the page reader built into Windows read 
 - **An older order nobody linked.** Is the Cabinet Secretary's approval needed for a late foreign visit proposal? The ledger said yes from `doe_095` page 1. The answer is no, from `doe_090` page 1.
 - **Whole order never seen.** On 7 held back questions whose order is not in the papers, the ledger never named it. In 5 it said the papers do not cover it, and in 2 it answered from another order.
 - The source site lists some orders twice or under another order's title, and swaps day and month in some old dates. We use the date printed on the page.
-- We wrote the questions ourselves, on subjects that change often, so real daily questions may be easier.
+- An AI assistant drafted the questions and labels from the page pictures, and no person has checked them. They are on subjects that change often, so real daily questions may be easier.
 
 ## 6. Earlier work
 [Controlling Authority Retrieval](https://arxiv.org/abs/2604.14488) and [work on German statutes](https://arxiv.org/abs/2605.23497) show that search returns replaced law. [LawInForce](https://aclanthology.org/2026.aacl-long.42/) tests this on US rules, and [SAT Graph RAG](https://arxiv.org/abs/2505.00039) keeps versions of laws in a graph. They start from clean text where the versions are already known. Indian office orders have no joined version, so we read the chain out of the orders themselves, from pictures, down to single paragraphs. And we try to name the order that is missing.

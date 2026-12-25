@@ -83,7 +83,7 @@ To run Patram yourself, start BharatGen's own server for Patram 1.5 on a GPU wit
 - The app shows saved answers unless Patram is running. A new question needs Patram on a GPU.
 - Adding your own orders is built and tested with saved replies. We have not yet tried it with Patram running.
 - One file is taken as one order, dated by its first page. Later orders copied into the same file are marked as such.
-- We wrote the test questions ourselves, about subjects that change often.
+- An AI assistant drafted the test questions and their labels from the page pictures, about subjects that change often. No person has checked the labels.
 - It helps a person find the right paper. It is not legal advice.
 
 ## Sources
