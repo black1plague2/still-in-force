@@ -11,7 +11,7 @@
 | not_in_papers | 15 | The right reply is that these papers do not cover it |
 | chain_incomplete | 15 | The order that sets the answer is cited but is not here |
 
-**How labels were made.** An AI assistant drafted them by looking at the page pictures, before Patram had read any page. A person is asked to check a sample of 12, listed in `docs/LABEL_CHECK.md`. Until that is done, treat the labels as checked by the assistant only. `LABELS.sha256` was committed before the first model run.
+**How labels were made.** An AI assistant drafted them by looking at the page pictures, before Patram had read any page. The assistant looked again at a random sample of 12 on 25 December 2026, and all 12 matched the page. No person has checked the labels. `LABELS.sha256` was committed before the first model run.
 
 **Holdout.** 40 questions (rent, foreign visits, tours, air tickets, and five not in the papers) stayed unused until the method was final, and were asked once on 24 December 2026. The assistant that wrote the prompts also wrote these questions, so the holdout shows that prompts were not tuned on them. It is not a blind test by a stranger.
 

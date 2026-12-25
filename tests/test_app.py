@@ -241,3 +241,21 @@ def test_warnings_read_like_sentences():
     desk = web.Desk.__new__(web.Desk)
     desk.book = type("B", (), {"orders": {}})()
     assert desk.name_orders("link from doe_111 is not verified (linked)") == "We could not make certain what doe_111 changed here."
+
+
+def test_a_fresh_copy_answers_from_patram_and_not_by_hand(tmp_path):
+    """Someone who starts the app first, before reproduce.py, has only the one file with saved replies."""
+    import shutil
+    import subprocess
+    if not (web.ROOT / "runs/patram_replies.jsonl").exists():
+        pytest.skip("no saved replies here")
+    for part in ("app", "src", "eval"):
+        shutil.copytree(web.ROOT / part, tmp_path / part, ignore=shutil.ignore_patterns("__pycache__"))
+    for part in ("data", "runs"):
+        (tmp_path / part).mkdir()
+        for f in (web.ROOT / part).iterdir():
+            if f.is_file():
+                shutil.copy(f, tmp_path / part)
+    said = subprocess.run([sys.executable, "-X", "utf8", "-c", "import server; print(server.info()['stand_in'], len(server.main_desk().first))"],
+                          cwd=tmp_path / "app", capture_output=True, text=True, timeout=300)
+    assert said.stdout.split() == ["False", "6"], said.stderr[-800:]

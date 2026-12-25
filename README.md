@@ -2,6 +2,8 @@
 
 **Patram reads scanned government orders. You ask a question and pick a day, and you get the rule it finds, the page it comes from, and a warning when an order in between is missing.**
 
+**[Try it in your browser](https://still-in-force-a5wpl23sqa-el.a.run.app)** and **[watch the film](https://youtu.be/_jlVGvL2dG0)** (2 minutes 36 seconds). The page sleeps when nobody uses it, so the first visit takes about 15 seconds. It answers from what Patram said when we ran it. A new question needs Patram on a GPU.
+
 ![The app is asked for the laptop price limit on 1 January 2021. It gives no answer, says an order of 27 March 2020 is missing, and shows the page that names it.](docs/pictures/missing_order.png)
 
 ## What we found

@@ -324,6 +324,7 @@ def keep_apart(model, folder: Path):
 @lru_cache(1)
 def main_desk() -> Desk:
     run = Run()
+    run.unpack()        # a fresh copy holds Patram's replies in one file; without this it would show the hand written answers
     run.model = keep_apart(run.model, ROOT / "data/work/app")
     files = ROOT / "data/orders_files.csv"
     if not patram_pages_saved():
